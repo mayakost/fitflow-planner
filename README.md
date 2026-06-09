@@ -12,10 +12,15 @@ saved locally in the browser.
 
 - **Exercise library** — 20 seeded exercises with search and filters by muscle
   group and equipment.
+- **Healthy meals** — 20 seeded meals (breakfast, lunch, dinner, snacks) with
+  calories and macros. Search and filter by meal type, then add them to any day
+  with a chosen number of servings.
 - **Weekly planner** — a 7-day board; add exercises with custom sets/reps and
-  tick them off as done. Week-completion percentage updates live.
+  meals with servings, then tick them off as done. Week-completion percentage
+  (across both workouts and meals) updates live.
 - **Stats dashboard** — totals for exercises, sets, completed work, and training
-  volume, plus a muscle-group balance chart.
+  volume, a muscle-group balance chart, plus nutrition totals (meals, calories,
+  protein, average calories per day) and a calories-by-day chart.
 - **Persistent** — your plan is stored in `localStorage`, so it survives reloads.
 - **Responsive** — works on desktop and mobile.
 
@@ -28,7 +33,7 @@ tooling, so it runs anywhere static files can be served.
 |--------------|-------------------------------------------|
 | `index.html` | Markup and view structure                 |
 | `styles.css` | All styling (dark theme, responsive grid) |
-| `data.js`    | Seed exercise library and day list        |
+| `data.js`    | Seed exercise + meal libraries and day list |
 | `app.js`     | App logic, state, and persistence         |
 
 ## Running locally

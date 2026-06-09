@@ -105,6 +105,13 @@ body {
 .badge-beginner { background: rgba(54,214,160,0.18); color: var(--accent-2); }
 .badge-intermediate { background: rgba(91,140,255,0.18); color: var(--accent); }
 .badge-advanced { background: rgba(255,107,129,0.18); color: var(--danger); }
+.badge-meal { background: rgba(54,214,160,0.18); color: var(--accent-2); }
+
+/* meal section in day columns */
+.meal-section { margin-top: 12px; padding-top: 10px; border-top: 1px dashed rgba(255,255,255,0.1); }
+.meal-section-label { display: block; font-size: 11px; font-weight: 700; color: var(--muted); margin-bottom: 8px; }
+.plan-item.meal-item { background: rgba(54,214,160,0.08); border: 1px solid rgba(54,214,160,0.15); }
+.plan-item.meal-item .plan-check input { accent-color: var(--accent-2); }
 
 /* week grid */
 .week-grid {
