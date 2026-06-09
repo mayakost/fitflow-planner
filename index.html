@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FitFlow — Weekly Workout Planner</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">💪</span>
+      <div>
+        <h1>FitFlow</h1>
+        <p class="tagline">Plan your week, one rep at a time</p>
+      </div>
+    </div>
+    <nav class="tabs" role="tablist">
+      <button class="tab is-active" data-view="planner" role="tab">Planner</button>
+      <button class="tab" data-view="library" role="tab">Exercise Library</button>
+      <button class="tab" data-view="stats" role="tab">Stats</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- PLANNER VIEW -->
+    <section id="planner" class="view is-active">
+      <div class="view-head">
+        <h2>This Week</h2>
+        <div class="view-actions">
+          <span class="week-progress" id="weekProgress">0% complete</span>
+          <button class="btn btn-ghost" id="clearWeek">Clear week</button>
+        </div>
+      </div>
+      <div class="week-grid" id="weekGrid"><!-- days injected here --></div>
+    </section>
+
+    <!-- LIBRARY VIEW -->
+    <section id="library" class="view">
+      <div class="view-head">
+        <h2>Exercise Library</h2>
+        <div class="filters">
+          <input type="search" id="searchInput" placeholder="Search exercises…" />
+          <select id="muscleFilter">
+            <option value="">All muscle groups</option>
+          </select>
+          <select id="equipFilter">
+            <option value="">All equipment</option>
+          </select>
+        </div>
+      </div>
+      <div class="card-grid" id="libraryGrid"><!-- exercise cards injected here --></div>
+    </section>
+
+    <!-- STATS VIEW -->
+    <section id="stats" class="view">
+      <div class="view-head"><h2>Weekly Stats</h2></div>
+      <div class="stat-cards">
+        <div class="stat-card"><span class="stat-num" id="statExercises">0</span><span class="stat-label">Exercises planned</span></div>
+        <div class="stat-card"><span class="stat-num" id="statSets">0</span><span class="stat-label">Total sets</span></div>
+        <div class="stat-card"><span class="stat-num" id="statDone">0</span><span class="stat-label">Completed</span></div>
+        <div class="stat-card"><span class="stat-num" id="statVolume">0</span><span class="stat-label">Volume (reps)</span></div>
+      </div>
+      <div class="breakdown">
+        <h3>Muscle group balance</h3>
+        <div id="muscleBars" class="bars"><!-- bars injected --></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Add-to-day modal -->
+  <div class="modal-overlay" id="modalOverlay" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <h3 id="modalTitle">Add Exercise</h3>
+      <p class="modal-sub" id="modalExercise"></p>
+      <label>Day
+        <select id="modalDay"></select>
+      </label>
+      <div class="row">
+        <label>Sets <input type="number" id="modalSets" min="1" max="20" value="3" /></label>
+        <label>Reps <input type="number" id="modalReps" min="1" max="100" value="10" /></label>
+      </div>
+      <div class="modal-actions">
+        <button class="btn btn-ghost" id="modalCancel">Cancel</button>
+        <button class="btn btn-primary" id="modalConfirm">Add to plan</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" hidden></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
