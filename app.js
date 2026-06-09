@@ -3,9 +3,13 @@
   "use strict";
 
   const STORAGE_KEY = "fitflow.plan.v1";
+  const WEIGHT_KEY = "fitflow.weight.v1";
 
   // plan: { [day]: [{ uid, exerciseId, sets, reps, done }] }
   let plan = loadPlan();
+
+  // weightLog: { unit: "kg" | "lb", weights: { [day]: number | null } }
+  let weightLog = loadWeights();
 
   // ---- persistence ---------------------------------------------------------
   function loadPlan() {
@@ -25,6 +29,39 @@
       localStorage.setItem(STORAGE_KEY, JSON.stringify(plan));
     } catch (e) {
       console.warn("Could not save plan:", e);
+    }
+  }
+
+  function loadWeights() {
+    try {
+      const raw = localStorage.getItem(WEIGHT_KEY);
+      if (raw) {
+        const parsed = JSON.parse(raw);
+        return normalizeWeightLog(parsed);
+      }
+    } catch (e) {
+      console.warn("Could not read saved weights:", e);
+    }
+    return normalizeWeightLog(null);
+  }
+
+  function normalizeWeightLog(parsed) {
+    const log = { unit: "kg", weights: {} };
+    if (parsed && (parsed.unit === "kg" || parsed.unit === "lb")) {
+      log.unit = parsed.unit;
+    }
+    DAYS.forEach((d) => {
+      const v = parsed && parsed.weights ? parsed.weights[d] : null;
+      log.weights[d] = typeof v === "number" && !Number.isNaN(v) ? v : null;
+    });
+    return log;
+  }
+
+  function saveWeights() {
+    try {
+      localStorage.setItem(WEIGHT_KEY, JSON.stringify(weightLog));
+    } catch (e) {
+      console.warn("Could not save weights:", e);
     }
   }
 
@@ -48,6 +85,7 @@
       tabs.forEach((t) => t.classList.toggle("is-active", t === tab));
       views.forEach((v) => v.classList.toggle("is-active", v.id === target));
       if (target === "stats") renderStats();
+      if (target === "weight") renderWeight();
     });
   });
 
@@ -293,6 +331,140 @@
       .join("");
   }
 
+  // ---- weight tracker ------------------------------------------------------
+  const weightRows = document.getElementById("weightRows");
+  const weightChart = document.getElementById("weightChart");
+  const weightUnit = document.getElementById("weightUnit");
+  const weightLatest = document.getElementById("weightLatest");
+  const weightAverage = document.getElementById("weightAverage");
+  const weightChange = document.getElementById("weightChange");
+
+  function loggedDays() {
+    return DAYS.filter((d) => typeof weightLog.weights[d] === "number");
+  }
+
+  function formatWeight(value) {
+    if (typeof value !== "number" || Number.isNaN(value)) return "—";
+    const rounded = Math.round(value * 10) / 10;
+    return `${rounded} ${weightLog.unit}`;
+  }
+
+  function renderWeight() {
+    weightUnit.value = weightLog.unit;
+
+    weightRows.innerHTML = DAYS.map((day) => {
+      const value = weightLog.weights[day];
+      const val = typeof value === "number" ? value : "";
+      return `
+        <div class="weight-row">
+          <span class="weight-day">${day}</span>
+          <input type="number" class="weight-input" data-day="${day}"
+                 min="0" max="1000" step="0.1" inputmode="decimal"
+                 placeholder="—" value="${val}" aria-label="${day} weight" />
+          <span class="weight-unit-label">${weightLog.unit}</span>
+        </div>`;
+    }).join("");
+
+    renderWeightSummary();
+    renderWeightChart();
+  }
+
+  function renderWeightSummary() {
+    const days = loggedDays();
+    if (days.length === 0) {
+      weightLatest.textContent = "—";
+      weightAverage.textContent = "—";
+      weightChange.textContent = "—";
+      return;
+    }
+
+    const values = days.map((d) => weightLog.weights[d]);
+    const latest = values[values.length - 1];
+    const avg = values.reduce((sum, v) => sum + v, 0) / values.length;
+    const change = values[values.length - 1] - values[0];
+
+    weightLatest.textContent = formatWeight(latest);
+    weightAverage.textContent = formatWeight(avg);
+
+    if (days.length < 2 || change === 0) {
+      weightChange.textContent = days.length < 2 ? "—" : `0 ${weightLog.unit}`;
+    } else {
+      const sign = change > 0 ? "+" : "−";
+      const rounded = Math.round(Math.abs(change) * 10) / 10;
+      weightChange.textContent = `${sign}${rounded} ${weightLog.unit}`;
+    }
+  }
+
+  function renderWeightChart() {
+    const days = loggedDays();
+    if (days.length === 0) {
+      weightChart.innerHTML = '<p class="empty">Log your weight above to see the trend.</p>';
+      return;
+    }
+
+    const values = DAYS.map((d) => weightLog.weights[d]).filter((v) => typeof v === "number");
+    const max = Math.max(...values);
+    const min = Math.min(...values);
+    const span = max - min || 1;
+
+    weightChart.innerHTML = DAYS.map((day) => {
+      const value = weightLog.weights[day];
+      const has = typeof value === "number";
+      // Scale 35%–100% so equal/near-equal weights stay visible.
+      const height = has ? 35 + Math.round(((value - min) / span) * 65) : 0;
+      return `
+        <div class="wchart-col">
+          <span class="wchart-value">${has ? Math.round(value * 10) / 10 : ""}</span>
+          <div class="wchart-bar ${has ? "" : "is-empty"}" style="height:${height}%"></div>
+          <span class="wchart-label">${day.slice(0, 3)}</span>
+        </div>`;
+    }).join("");
+  }
+
+  weightRows.addEventListener("input", (e) => {
+    const input = e.target.closest(".weight-input");
+    if (!input) return;
+    const day = input.dataset.day;
+    const raw = input.value.trim();
+    if (raw === "") {
+      weightLog.weights[day] = null;
+    } else {
+      const n = parseFloat(raw);
+      weightLog.weights[day] = Number.isNaN(n) ? null : Math.min(1000, Math.max(0, n));
+    }
+    saveWeights();
+    renderWeightSummary();
+    renderWeightChart();
+  });
+
+  weightUnit.addEventListener("change", () => {
+    const next = weightUnit.value === "lb" ? "lb" : "kg";
+    if (next === weightLog.unit) return;
+    const factor = next === "lb" ? 2.20462 : 1 / 2.20462;
+    DAYS.forEach((d) => {
+      if (typeof weightLog.weights[d] === "number") {
+        weightLog.weights[d] = Math.round(weightLog.weights[d] * factor * 10) / 10;
+      }
+    });
+    weightLog.unit = next;
+    saveWeights();
+    renderWeight();
+    showToast(`Switched to ${next}`);
+  });
+
+  document.getElementById("clearWeights").addEventListener("click", () => {
+    if (loggedDays().length === 0) {
+      showToast("No weight entries to clear");
+      return;
+    }
+    if (confirm("Clear all weight entries for this week?")) {
+      DAYS.forEach((d) => (weightLog.weights[d] = null));
+      saveWeights();
+      renderWeight();
+      showToast("Weight entries cleared");
+    }
+  });
+
   // ---- toast ---------------------------------------------------------------
   const toast = document.getElementById("toast");
   let toastTimer = null;
@@ -311,4 +483,5 @@
   populateFilters();
   renderLibrary();
   renderWeek();
+  renderWeight();
 })();

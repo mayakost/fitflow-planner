@@ -18,6 +18,7 @@
     <nav class="tabs" role="tablist">
       <button class="tab is-active" data-view="planner" role="tab">Planner</button>
       <button class="tab" data-view="library" role="tab">Exercise Library</button>
+      <button class="tab" data-view="weight" role="tab">Weight</button>
       <button class="tab" data-view="stats" role="tab">Stats</button>
     </nav>
   </header>
@@ -50,6 +51,36 @@
         </div>
       </div>
       <div class="card-grid" id="libraryGrid"><!-- exercise cards injected here --></div>
+    </section>
+
+    <!-- WEIGHT VIEW -->
+    <section id="weight" class="view">
+      <div class="view-head">
+        <h2>Weekly Weight Tracker</h2>
+        <div class="view-actions">
+          <select id="weightUnit" aria-label="Weight unit">
+            <option value="kg">kg</option>
+            <option value="lb">lb</option>
+          </select>
+          <button class="btn btn-ghost" id="clearWeights">Clear entries</button>
+        </div>
+      </div>
+
+      <div class="weight-summary" id="weightSummary">
+        <div class="stat-card"><span class="stat-num" id="weightLatest">—</span><span class="stat-label">Latest</span></div>
+        <div class="stat-card"><span class="stat-num" id="weightAverage">—</span><span class="stat-label">Weekly average</span></div>
+        <div class="stat-card"><span class="stat-num" id="weightChange">—</span><span class="stat-label">Change this week</span></div>
+      </div>
+
+      <div class="breakdown">
+        <h3>Log by day</h3>
+        <div id="weightRows" class="weight-rows"><!-- day rows injected here --></div>
+      </div>
+
+      <div class="breakdown">
+        <h3>Trend</h3>
+        <div id="weightChart" class="weight-chart"><!-- chart bars injected here --></div>
+      </div>
     </section>
 
     <!-- STATS VIEW -->

@@ -161,6 +161,45 @@ body {
 .bar-fill { height: 100%; background: linear-gradient(90deg, var(--accent), var(--accent-2)); border-radius: 999px; transition: width 0.4s ease; }
 .bar-value { font-size: 12px; color: var(--muted); text-align: right; }
 
+/* weight tracker */
+.weight-summary {
+  display: grid; gap: 16px; margin-bottom: 28px;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+}
+#weightUnit {
+  background: var(--card); border: 1px solid rgba(255,255,255,0.1);
+  color: var(--text); padding: 9px 12px; border-radius: 10px; font-size: 14px;
+}
+.weight-rows { display: flex; flex-direction: column; gap: 10px; margin-bottom: 28px; }
+.weight-row {
+  display: grid; grid-template-columns: 110px 1fr 36px; align-items: center; gap: 12px;
+  background: var(--card); border: 1px solid rgba(255,255,255,0.07);
+  border-radius: 10px; padding: 10px 14px;
+}
+.weight-day { font-size: 14px; font-weight: 600; }
+.weight-input {
+  background: var(--bg-soft); border: 1px solid rgba(255,255,255,0.1);
+  color: var(--text); padding: 8px 11px; border-radius: 9px; font-size: 14px; width: 100%;
+}
+.weight-input:focus { outline: none; border-color: var(--accent); }
+.weight-unit-label { color: var(--muted); font-size: 13px; }
+
+.weight-chart {
+  display: grid; grid-auto-flow: column; grid-auto-columns: 1fr;
+  align-items: end; gap: 10px; min-height: 180px;
+  background: var(--card); border: 1px solid rgba(255,255,255,0.07);
+  border-radius: var(--radius); padding: 18px 14px;
+}
+.wchart-col { display: flex; flex-direction: column; align-items: center; height: 160px; justify-content: flex-end; gap: 6px; }
+.wchart-value { font-size: 11px; color: var(--muted); min-height: 14px; }
+.wchart-bar {
+  width: 70%; max-width: 44px; border-radius: 8px 8px 0 0;
+  background: linear-gradient(180deg, var(--accent), var(--accent-2));
+  transition: height 0.4s ease; min-height: 4px;
+}
+.wchart-bar.is-empty { background: rgba(255,255,255,0.08); }
+.wchart-label { font-size: 11px; color: var(--muted); }
+
 /* modal */
 .modal-overlay {
   position: fixed; inset: 0; background: rgba(5,7,18,0.7);
