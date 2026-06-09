@@ -18,6 +18,7 @@
     <nav class="tabs" role="tablist">
       <button class="tab is-active" data-view="planner" role="tab">Planner</button>
       <button class="tab" data-view="library" role="tab">Exercise Library</button>
+      <button class="tab" data-view="meals" role="tab">Meals</button>
       <button class="tab" data-view="stats" role="tab">Stats</button>
     </nav>
   </header>
@@ -52,6 +53,20 @@
       <div class="card-grid" id="libraryGrid"><!-- exercise cards injected here --></div>
     </section>
 
+    <!-- MEALS VIEW -->
+    <section id="meals" class="view">
+      <div class="view-head">
+        <h2>Healthy Meals</h2>
+        <div class="filters">
+          <input type="search" id="mealSearchInput" placeholder="Search meals…" />
+          <select id="mealCategoryFilter">
+            <option value="">All meal types</option>
+          </select>
+        </div>
+      </div>
+      <div class="card-grid" id="mealGrid"><!-- meal cards injected here --></div>
+    </section>
+
     <!-- STATS VIEW -->
     <section id="stats" class="view">
       <div class="view-head"><h2>Weekly Stats</h2></div>
@@ -64,6 +79,20 @@
       <div class="breakdown">
         <h3>Muscle group balance</h3>
         <div id="muscleBars" class="bars"><!-- bars injected --></div>
+      </div>
+
+      <div class="view-head" style="margin-top:32px">
+        <h2>Nutrition</h2>
+      </div>
+      <div class="stat-cards">
+        <div class="stat-card"><span class="stat-num" id="statMeals">0</span><span class="stat-label">Meals planned</span></div>
+        <div class="stat-card"><span class="stat-num" id="statCalories">0</span><span class="stat-label">Total calories</span></div>
+        <div class="stat-card"><span class="stat-num" id="statProtein">0</span><span class="stat-label">Protein (g)</span></div>
+        <div class="stat-card"><span class="stat-num" id="statAvgCalories">0</span><span class="stat-label">Avg calories / day</span></div>
+      </div>
+      <div class="breakdown">
+        <h3>Calories by day</h3>
+        <div id="calorieBars" class="bars"><!-- bars injected --></div>
       </div>
     </section>
   </main>
@@ -83,6 +112,22 @@
       <div class="modal-actions">
         <button class="btn btn-ghost" id="modalCancel">Cancel</button>
         <button class="btn btn-primary" id="modalConfirm">Add to plan</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Add-meal-to-day modal -->
+  <div class="modal-overlay" id="mealModalOverlay" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="mealModalTitle">
+      <h3 id="mealModalTitle">Add Meal</h3>
+      <p class="modal-sub" id="mealModalDesc"></p>
+      <label>Day
+        <select id="mealModalDay"></select>
+      </label>
+      <label>Servings <input type="number" id="mealModalServings" min="1" max="20" value="1" /></label>
+      <div class="modal-actions">
+        <button class="btn btn-ghost" id="mealModalCancel">Cancel</button>
+        <button class="btn btn-primary" id="mealModalConfirm">Add to plan</button>
       </div>
     </div>
   </div>
