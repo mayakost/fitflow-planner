@@ -46,6 +46,19 @@ python3 -m http.server 8000
 # then visit http://localhost:8000
 ```
 
+## Local development
+
+There are no dependencies to install and no build step — it's plain HTML, CSS,
+and vanilla JavaScript. Clone the repo and serve the files with any static
+server, then edit the source and refresh your browser to see changes.
+
+```bash
+git clone https://github.com/mayakost/fitflow-planner.git
+cd fitflow-planner
+python3 -m http.server 8000
+# then visit http://localhost:8000
+```
+
 ## Deploying
 
 Because it's fully static, you can host it on GitHub Pages, Netlify, or any
