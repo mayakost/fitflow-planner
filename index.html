@@ -58,10 +58,10 @@
       <div class="view-head">
         <h2>Weekly Weight Tracker</h2>
         <div class="view-actions">
-          <select id="weightUnit" aria-label="Weight unit">
-            <option value="kg">kg</option>
-            <option value="lb">lb</option>
-          </select>
+          <div class="unit-toggle" id="weightUnit" role="radiogroup" aria-label="Weight unit">
+            <button type="button" class="unit-toggle-btn is-active" data-unit="kg" role="radio" aria-checked="true">kg</button>
+            <button type="button" class="unit-toggle-btn" data-unit="lb" role="radio" aria-checked="false">lb</button>
+          </div>
           <button class="btn btn-ghost" id="clearWeights">Clear entries</button>
         </div>
       </div>
