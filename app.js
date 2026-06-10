@@ -349,8 +349,16 @@
     return `${rounded} ${weightLog.unit}`;
   }
 
+  function syncUnitToggle() {
+    weightUnit.querySelectorAll(".unit-toggle-btn").forEach((btn) => {
+      const active = btn.dataset.unit === weightLog.unit;
+      btn.classList.toggle("is-active", active);
+      btn.setAttribute("aria-checked", active ? "true" : "false");
+    });
+  }
+
   function renderWeight() {
-    weightUnit.value = weightLog.unit;
+    syncUnitToggle();
 
     weightRows.innerHTML = DAYS.map((day) => {
       const value = weightLog.weights[day];
@@ -437,8 +445,10 @@
     renderWeightChart();
   });
 
-  weightUnit.addEventListener("change", () => {
-    const next = weightUnit.value === "lb" ? "lb" : "kg";
+  weightUnit.addEventListener("click", (e) => {
+    const btn = e.target.closest(".unit-toggle-btn");
+    if (!btn) return;
+    const next = btn.dataset.unit === "lb" ? "lb" : "kg";
     if (next === weightLog.unit) return;
     const factor = next === "lb" ? 2.20462 : 1 / 2.20462;
     DAYS.forEach((d) => {
