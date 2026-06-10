@@ -14,6 +14,9 @@ saved locally in the browser.
   group and equipment.
 - **Weekly planner** — a 7-day board; add exercises with custom sets/reps and
   tick them off as done. Week-completion percentage updates live.
+- **Weight tracker** — log your bodyweight for each day of the week in kg or lb,
+  see your latest/average/weekly change at a glance, and watch a trend chart
+  update live. Switching units converts existing entries automatically.
 - **Stats dashboard** — totals for exercises, sets, completed work, and training
   volume, plus a muscle-group balance chart.
 - **Persistent** — your plan is stored in `localStorage`, so it survives reloads.
