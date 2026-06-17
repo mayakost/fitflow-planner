@@ -62,6 +62,27 @@ body {
   flex-wrap: wrap; gap: 14px; margin-bottom: 20px;
 }
 .view-head h2 { margin: 0; font-size: 22px; }
+
+/* motivational message */
+.motivation {
+  margin: 0 0 20px;
+  padding: 14px 18px;
+  border-radius: var(--radius);
+  background: linear-gradient(135deg, rgba(91,140,255,0.16), rgba(54,214,160,0.16));
+  border: 1px solid rgba(255,255,255,0.08);
+  color: var(--text);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.4;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.motivation::before {
+  content: "✨";
+  font-size: 18px;
+}
+.motivation:empty { display: none; }
 .view-actions { display: flex; align-items: center; gap: 14px; }
 .week-progress { color: var(--accent-2); font-weight: 700; font-size: 14px; }
 
