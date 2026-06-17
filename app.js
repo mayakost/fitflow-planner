@@ -195,6 +195,23 @@
     return Math.min(max, Math.max(min, n));
   }
 
+  // ---- motivation ----------------------------------------------------------
+  const motivation = document.getElementById("motivation");
+
+  function renderMotivation() {
+    if (!motivation) return;
+    const messages =
+      typeof MOTIVATIONAL_MESSAGES !== "undefined" && MOTIVATIONAL_MESSAGES.length
+        ? MOTIVATIONAL_MESSAGES
+        : ["Let's get to work! 💪"];
+    // Pick a message based on the day of the year so it stays stable for the
+    // whole day but rotates naturally over time.
+    const now = new Date();
+    const start = new Date(now.getFullYear(), 0, 0);
+    const dayOfYear = Math.floor((now - start) / 86400000);
+    motivation.textContent = messages[dayOfYear % messages.length];
+  }
+
   // ---- planner -------------------------------------------------------------
   const weekGrid = document.getElementById("weekGrid");
   const weekProgress = document.getElementById("weekProgress");
@@ -482,6 +499,7 @@
   // ---- init ----------------------------------------------------------------
   populateFilters();
   renderLibrary();
+  renderMotivation();
   renderWeek();
   renderWeight();
 })();

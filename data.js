@@ -24,3 +24,20 @@ const EXERCISES = [
 ];
 
 const DAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
+
+// Motivational messages shown on the planner homescreen. Pure data — the app
+// picks one per day so the message stays consistent through the day.
+const MOTIVATIONAL_MESSAGES = [
+  "Every rep counts — show up for yourself today. 💪",
+  "Small steps every day add up to big results.",
+  "The only bad workout is the one you didn't do.",
+  "Discipline beats motivation. Plan it, then crush it.",
+  "Stronger than yesterday, one set at a time.",
+  "Your future self will thank you for today's effort.",
+  "Progress, not perfection. Keep moving forward.",
+  "Sweat now, shine later. You've got this!",
+  "Consistency is the key that unlocks results.",
+  "Train hard, rest well, repeat. Balance wins.",
+  "You don't have to be great to start, but you have to start.",
+  "Make today's workout your reason to be proud tonight.",
+];
