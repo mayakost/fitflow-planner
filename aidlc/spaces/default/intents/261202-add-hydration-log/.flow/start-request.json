@@ -1,0 +1,16 @@
+{
+  "schema": "shipyard.flow.start-request/v1",
+  "space": "default",
+  "intentId": "261202-add-hydration-log",
+  "title": "add hydration log",
+  "flow": "aidlc-lite",
+  "flowVersion": "0.1.0",
+  "source": "idea",
+  "sourcePath": "inception/understand/idea.md",
+  "requestedBy": {
+    "login": "mayakost@amazon.com",
+    "name": "mayakost@amazon.com",
+    "userId": "d42884e8-6011-7096-d070-d9c9c79de8b6"
+  },
+  "requestedAt": "2026-12-02T21:40:59Z"
+}
