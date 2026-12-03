@@ -19,7 +19,7 @@
    "channel": "__interrupt__",
    "value": {
     "type": "msgpack",
-    "data": "kceqApOvbGFuZ2dyYXBoLnR5cGVzqUludGVycnVwdIOldmFsdWWHpGtpbmSodmFsaWRhdGWlc3RhZ2WqdW5kZXJzdGFuZKRub2Rlp2NsYXJpZnmkZ2F0ZcCnYXR0ZW1wdAGqcXVlc3Rpb25JZMCocXVlc3Rpb27Aomlk2SBhYTVhN2VlNDdiMGI4ZTJmOGE5YzVlZTM3MDU4MTU3Za9yZXNwb25zZV9zY2hlbWHA"
+    "data": "kcevApOvbGFuZ2dyYXBoLnR5cGVzqUludGVycnVwdIOldmFsdWWHpGtpbmSoZ2VuZXJhdGWlc3RhZ2WqdW5kZXJzdGFuZKRub2RlrHJlcXVpcmVtZW50c6RnYXRlwKdhdHRlbXB0AKpxdWVzdGlvbklkwKhxdWVzdGlvbsCiaWTZIGE3NmJiMWU2MGM3ZGZiZmQ0NWVkNjM3NmExMmQzNmU1r3Jlc3BvbnNlX3NjaGVtYcA="
    },
    "taskPath": "~__pregel_pull, understand"
   },

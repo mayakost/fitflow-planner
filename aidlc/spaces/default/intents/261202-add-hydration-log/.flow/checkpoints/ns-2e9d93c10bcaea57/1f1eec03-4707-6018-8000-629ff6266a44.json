@@ -1,0 +1,27 @@
+{
+ "schema": "shipyard.flow.checkpoint/v1",
+ "threadId": "261202-add-hydration-log",
+ "checkpointNs": "understand:3ff70b99-85c0-023f-3983-acb080f9680d|requirements:ff0477a7-8f91-a69d-1565-727f6e8d8841",
+ "checkpointId": "1f1eec03-4707-6018-8000-629ff6266a44",
+ "parentCheckpointId": "1f1eec03-4705-60ac-bfff-0b029dd2256b",
+ "checkpoint": {
+  "type": "msgpack",
+  "data": "h6F2BKJ0c9kgMjAyNi0xMi0wM1QwMjoyMToxMC42MTExMzgrMDA6MDCiaWTZJDFmMWVlYzAzLTQ3MDctNjAxOC04MDAwLTYyOWZmNjI2NmE0NK5jaGFubmVsX3ZhbHVlc4Slbm9kZXOCpmludGFrZYilc3RhdGWkZG9uZaVwYXJ0c4OoZ2VuZXJhdGWkZG9uZaVob29rc6Rkb25lqHZhbGlkYXRlpGRvbmWncmVwYWlycwGrdmFsaWRhdGlvbnMCqHByb2JsZW1zkKdhbnN3ZXJzkKVyb3V0ZcCwcGVuZGluZ19xdWVzdGlvbsCnY2xhcmlmeYilc3RhdGWkZG9uZaVwYXJ0c4OoZ2VuZXJhdGWkZG9uZaVob29rc6Rkb25lqHZhbGlkYXRlpGRvbmWncmVwYWlycwCrdmFsaWRhdGlvbnMBqHByb2JsZW1zkKdhbnN3ZXJzkoOiaWSjcS0xpHRleHTZR0V4aXN0aW5nIGNvbnN1bWVyIGhlYWx0aC93ZWxsbmVzcyBhcHAsIGluZGl2aWR1YWwgYWR1bHQgdXNlcnMgKGRlZmF1bHQpq2Fuc3dlcmVkX2J5gqVsb2dpbrNtYXlha29zdEBhbWF6b24uY29tpG5hbWWzbWF5YWtvc3RAYW1hem9uLmNvbYOiaWSjcS0ypHRleHTZY0RlZmF1bHQ6IGFkZCBlbnRyeSwgdG9kYXkncyB0b3RhbCwgZWRpdC9kZWxldGUgZW50cmllcy4gTm8gZ29hbHMsIHJlbWluZGVycywgaGlzdG9yeSBvciBvdGhlciB1bml0c6thbnN3ZXJlZF9ieYKlbG9naW6zbWF5YWtvc3RAYW1hem9uLmNvbaRuYW1ls21heWFrb3N0QGFtYXpvbi5jb22lcm91dGXAsHBlbmRpbmdfcXVlc3Rpb27ApWdhdGVzgK5xdWVzdGlvbl9jb3VudAKyYnJhbmNoOnRvOmdlbmVyYXRlwLBjaGFubmVsX3ZlcnNpb25zhalfX3N0YXJ0X1/ZIDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAypW5vZGVz2SAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMqVnYXRlc9kgMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDKucXVlc3Rpb25fY291bnTZIDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAysmJyYW5jaDp0bzpnZW5lcmF0ZdkgMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDKtdmVyc2lvbnNfc2VlboKpX19pbnB1dF9fgKlfX3N0YXJ0X1+BqV9fc3RhcnRfX9kgMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDGwdXBkYXRlZF9jaGFubmVsc5SyYnJhbmNoOnRvOmdlbmVyYXRlpWdhdGVzpW5vZGVzrnF1ZXN0aW9uX2NvdW50"
+ },
+ "metadata": {
+  "type": "msgpack",
+  "data": "g6Zzb3VyY2WkbG9vcKRzdGVwAKdwYXJlbnRzgqDZJDFmMWVlYmY4LWY4M2EtNjY0YS04MDAwLTRkOTk2MTUzNGYwNtkvdW5kZXJzdGFuZDozZmY3MGI5OS04NWMwLTAyM2YtMzk4My1hY2IwODBmOTY4MGTZJDFmMWVlYzAzLTQ3MDEtNjFkZC04MDAyLTlmZDJiZmI2Y2NmOA=="
+ },
+ "writes": [
+  {
+   "taskId": "c0d9d07b-0b12-ddc2-7880-86ebd07415cf",
+   "index": -3,
+   "channel": "__interrupt__",
+   "value": {
+    "type": "msgpack",
+    "data": "kcevApOvbGFuZ2dyYXBoLnR5cGVzqUludGVycnVwdIOldmFsdWWHpGtpbmSoZ2VuZXJhdGWlc3RhZ2WqdW5kZXJzdGFuZKRub2RlrHJlcXVpcmVtZW50c6RnYXRlwKdhdHRlbXB0AKpxdWVzdGlvbklkwKhxdWVzdGlvbsCiaWTZIGE3NmJiMWU2MGM3ZGZiZmQ0NWVkNjM3NmExMmQzNmU1r3Jlc3BvbnNlX3NjaGVtYcA="
+   },
+   "taskPath": "~__pregel_pull, generate"
+  }
+ ]
+}

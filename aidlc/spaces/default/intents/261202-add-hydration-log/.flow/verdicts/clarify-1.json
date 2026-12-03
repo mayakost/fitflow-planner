@@ -1,0 +1,30 @@
+{
+  "schema": "shipyard.flow.verdict/v1",
+  "node": "clarify",
+  "attempt": 1,
+  "result": "pass",
+  "route": null,
+  "filesRead": [
+    "aidlc/spaces/default/intents/261202-add-hydration-log/.flow/flow/skills/clarify-validator/SKILL.md",
+    "aidlc/spaces/default/intents/261202-add-hydration-log/.flow/flow/rules/verdict.md",
+    "aidlc/spaces/default/intents/261202-add-hydration-log/.flow/flow/rules/document-structure.md",
+    "aidlc/spaces/default/intents/261202-add-hydration-log/.flow/flow/skills/clarify/templates/clarifications.md",
+    "aidlc/spaces/default/intents/261202-add-hydration-log/inception/understand/clarifications.md"
+  ],
+  "checks": [
+    {"id": "D1", "result": "pass", "evidence": "First non-blank line after frontmatter is '# Clarifications: Add hydration log'; no placeholder."},
+    {"id": "D2", "result": "pass", "evidence": "Template and document both list: 1 Questions And Answers, 2 Contradictions, 3 Defaults Confirmed, 4 Assumptions, 5 Open Items. Same length, same text."},
+    {"id": "D3", "result": "pass", "evidence": "No '<!-- guidance' found in the document."},
+    {"id": "D4", "result": "pass", "evidence": "No '[TODO: write section'. All 5 sections have content (tables, 'None found.', lists)."},
+    {"id": "D5", "result": "pass", "evidence": "4 placeholders, all in Open Items: [TODO: state the problem and its cost], [TODO: add evidence], [TODO: define the metric], [TODO: name the repository and the parts that change]. Allowed; each has a decision."},
+    {"id": "D6", "result": "pass", "evidence": "No '<...>' template text in the document."},
+    {"id": "D7", "result": "pass", "evidence": "Line 12 before the first '##': '**Practices followed:** none in this space'."},
+    {"id": "C1", "result": "pass", "evidence": "q-1 and q-2 each have an answer and 'mayakost@amazon.com' as the person."},
+    {"id": "C2", "result": "pass", "evidence": "Questions q-1 (customer) and q-2 (scope) do not duplicate the file-answered items (Wish, Unit)."},
+    {"id": "C3", "result": "pass", "evidence": "'## Contradictions' says 'None found.'; nothing to settle."},
+    {"id": "C4", "result": "pass", "evidence": "3 defaults, each exact (adult individual users; add, today's total, edit/delete; ounces only; out-of-scope list) and each cites [answer:q-1] or [answer:q-2]."},
+    {"id": "C5", "result": "pass", "evidence": "AS-1 and AS-2 each state a reason ('follows from \"today's total\"'; 'Inferred from \"individual users\"')."},
+    {"id": "C6", "result": "pass", "evidence": "4 open items, each with a decision ('Go on; the requirements mark it [TODO: ...]'). Questions were asked, so the no-question rule does not apply."},
+    {"id": "C7", "result": "pass", "evidence": "No 'FR-' or 'NFR-' ids and no user stories found."}
+  ]
+}
