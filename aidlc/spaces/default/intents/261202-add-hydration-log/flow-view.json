@@ -5,11 +5,11 @@
   "flow": "aidlc-lite",
   "flowVersion": "0.1.0",
   "status": "running",
-  "updatedAt": "2026-12-03T02:25:44Z",
+  "updatedAt": "2026-12-03T02:26:11Z",
   "current": {
     "stage": "understand",
-    "node": "requirements",
-    "part": "validate"
+    "node": "user-stories",
+    "part": "generate"
   },
   "openQuestions": [],
   "stages": [
@@ -66,7 +66,7 @@
         {
           "id": "requirements",
           "title": "Requirements",
-          "state": "running",
+          "state": "done",
           "repairs": 1,
           "locked": true,
           "parts": [
@@ -80,7 +80,7 @@
             },
             {
               "kind": "validate",
-              "state": "running"
+              "state": "done"
             }
           ],
           "gate": null
@@ -88,13 +88,13 @@
         {
           "id": "user-stories",
           "title": "User stories",
-          "state": "pending",
+          "state": "running",
           "repairs": 0,
           "locked": false,
           "parts": [
             {
               "kind": "generate",
-              "state": "pending"
+              "state": "running"
             },
             {
               "kind": "hooks",

@@ -13,6 +13,7 @@
     "question_answered:q-2",
     "node_started:requirements",
     "question_asked:q-3",
-    "question_answered:q-3"
+    "question_answered:q-3",
+    "node_started:user-stories"
   ]
 }

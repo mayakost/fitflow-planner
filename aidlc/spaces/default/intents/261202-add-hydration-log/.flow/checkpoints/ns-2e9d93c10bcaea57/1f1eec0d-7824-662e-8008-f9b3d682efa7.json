@@ -22,6 +22,26 @@
     "data": "kcevApOvbGFuZ2dyYXBoLnR5cGVzqUludGVycnVwdIOldmFsdWWHpGtpbmSodmFsaWRhdGWlc3RhZ2WqdW5kZXJzdGFuZKRub2RlrHJlcXVpcmVtZW50c6RnYXRlwKdhdHRlbXB0AqpxdWVzdGlvbklkwKhxdWVzdGlvbsCiaWTZIDhjYTI4NzQyMTIzOTEzNTNlMTBhNTZiMTdkYTYwMDQ4r3Jlc3BvbnNlX3NjaGVtYcA="
    },
    "taskPath": "~__pregel_pull, validate"
+  },
+  {
+   "taskId": "4808b99e-b045-26f3-153f-00e36f04ed24",
+   "index": -4,
+   "channel": "__resume__",
+   "value": {
+    "type": "msgpack",
+    "data": "kYGmYWN0aW9upGRvbmU="
+   },
+   "taskPath": "~__pregel_pull, validate"
+  },
+  {
+   "taskId": "4808b99e-b045-26f3-153f-00e36f04ed24",
+   "index": 1,
+   "channel": "nodes",
+   "value": {
+    "type": "msgpack",
+    "data": "gaxyZXF1aXJlbWVudHOIpXN0YXRlpGRvbmWlcGFydHODqGdlbmVyYXRlpGRvbmWlaG9va3OkZG9uZah2YWxpZGF0ZaRkb25lp3JlcGFpcnMBq3ZhbGlkYXRpb25zAqhwcm9ibGVtc5CnYW5zd2Vyc5GDomlko3EtM6R0ZXh02VxXaGVyZSBjYW4gSSBmaW5kIHRoaXMgYXJ0aWZhY3QgeW91IG1lbnRpb24gaW4gdGhlIHBhdGggaW5jZXB0aW9uL3VuZGVyc3RhbmQvcmVxdWlyZW1lbnRzLm1kP6thbnN3ZXJlZF9ieYKlbG9naW6zbWF5YWtvc3RAYW1hem9uLmNvbaRuYW1ls21heWFrb3N0QGFtYXpvbi5jb22lcm91dGXAsHBlbmRpbmdfcXVlc3Rpb27A"
+   },
+   "taskPath": "~__pregel_pull, validate"
   }
  ]
 }

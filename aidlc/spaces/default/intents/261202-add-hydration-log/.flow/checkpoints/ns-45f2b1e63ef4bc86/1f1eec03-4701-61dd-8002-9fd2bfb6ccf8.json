@@ -22,6 +22,46 @@
     "data": "kcevApOvbGFuZ2dyYXBoLnR5cGVzqUludGVycnVwdIOldmFsdWWHpGtpbmSodmFsaWRhdGWlc3RhZ2WqdW5kZXJzdGFuZKRub2RlrHJlcXVpcmVtZW50c6RnYXRlwKdhdHRlbXB0AqpxdWVzdGlvbklkwKhxdWVzdGlvbsCiaWTZIDhjYTI4NzQyMTIzOTEzNTNlMTBhNTZiMTdkYTYwMDQ4r3Jlc3BvbnNlX3NjaGVtYcA="
    },
    "taskPath": "~__pregel_pull, requirements"
+  },
+  {
+   "taskId": "ff0477a7-8f91-a69d-1565-727f6e8d8841",
+   "index": 0,
+   "channel": "nodes",
+   "value": {
+    "type": "msgpack",
+    "data": "g6ZpbnRha2WIpXN0YXRlpGRvbmWlcGFydHODqGdlbmVyYXRlpGRvbmWlaG9va3OkZG9uZah2YWxpZGF0ZaRkb25lp3JlcGFpcnMBq3ZhbGlkYXRpb25zAqhwcm9ibGVtc5CnYW5zd2Vyc5Clcm91dGXAsHBlbmRpbmdfcXVlc3Rpb27Ap2NsYXJpZnmIpXN0YXRlpGRvbmWlcGFydHODqGdlbmVyYXRlpGRvbmWlaG9va3OkZG9uZah2YWxpZGF0ZaRkb25lp3JlcGFpcnMAq3ZhbGlkYXRpb25zAahwcm9ibGVtc5CnYW5zd2Vyc5KDomlko3EtMaR0ZXh02UdFeGlzdGluZyBjb25zdW1lciBoZWFsdGgvd2VsbG5lc3MgYXBwLCBpbmRpdmlkdWFsIGFkdWx0IHVzZXJzIChkZWZhdWx0KathbnN3ZXJlZF9ieYKlbG9naW6zbWF5YWtvc3RAYW1hem9uLmNvbaRuYW1ls21heWFrb3N0QGFtYXpvbi5jb22Domlko3EtMqR0ZXh02WNEZWZhdWx0OiBhZGQgZW50cnksIHRvZGF5J3MgdG90YWwsIGVkaXQvZGVsZXRlIGVudHJpZXMuIE5vIGdvYWxzLCByZW1pbmRlcnMsIGhpc3Rvcnkgb3Igb3RoZXIgdW5pdHOrYW5zd2VyZWRfYnmCpWxvZ2lus21heWFrb3N0QGFtYXpvbi5jb22kbmFtZbNtYXlha29zdEBhbWF6b24uY29tpXJvdXRlwLBwZW5kaW5nX3F1ZXN0aW9uwKxyZXF1aXJlbWVudHOIpXN0YXRlpGRvbmWlcGFydHODqGdlbmVyYXRlpGRvbmWlaG9va3OkZG9uZah2YWxpZGF0ZaRkb25lp3JlcGFpcnMBq3ZhbGlkYXRpb25zAqhwcm9ibGVtc5CnYW5zd2Vyc5GDomlko3EtM6R0ZXh02VxXaGVyZSBjYW4gSSBmaW5kIHRoaXMgYXJ0aWZhY3QgeW91IG1lbnRpb24gaW4gdGhlIHBhdGggaW5jZXB0aW9uL3VuZGVyc3RhbmQvcmVxdWlyZW1lbnRzLm1kP6thbnN3ZXJlZF9ieYKlbG9naW6zbWF5YWtvc3RAYW1hem9uLmNvbaRuYW1ls21heWFrb3N0QGFtYXpvbi5jb22lcm91dGXAsHBlbmRpbmdfcXVlc3Rpb27A"
+   },
+   "taskPath": "~__pregel_pull, requirements"
+  },
+  {
+   "taskId": "ff0477a7-8f91-a69d-1565-727f6e8d8841",
+   "index": 1,
+   "channel": "gates",
+   "value": {
+    "type": "msgpack",
+    "data": "gA=="
+   },
+   "taskPath": "~__pregel_pull, requirements"
+  },
+  {
+   "taskId": "ff0477a7-8f91-a69d-1565-727f6e8d8841",
+   "index": 2,
+   "channel": "question_count",
+   "value": {
+    "type": "msgpack",
+    "data": "Aw=="
+   },
+   "taskPath": "~__pregel_pull, requirements"
+  },
+  {
+   "taskId": "ff0477a7-8f91-a69d-1565-727f6e8d8841",
+   "index": 3,
+   "channel": "branch:to:user-stories",
+   "value": {
+    "type": "null",
+    "data": ""
+   },
+   "taskPath": "~__pregel_pull, requirements"
   }
  ]
 }
