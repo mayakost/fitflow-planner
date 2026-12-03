@@ -22,6 +22,46 @@
     "data": "kcgC0AKTr2xhbmdncmFwaC50eXBlc6lJbnRlcnJ1cHSDpXZhbHVlh6RraW5kqHF1ZXN0aW9upXN0YWdlqnVuZGVyc3RhbmSkbm9kZadjbGFyaWZ5pGdhdGXAp2F0dGVtcHQAqnF1ZXN0aW9uSWSjcS0yqHF1ZXN0aW9ug6R0ZXh02gEXV2hhdCBzaG91bGQgdGhlIGZpcnN0IHJlbGVhc2Ugb2YgdGhlIGh5ZHJhdGlvbiBsb2cgaW5jbHVkZT8gVGhlIGRlZmF1bHQgaXMgdGhlIHNtYWxsZXN0IHZlcnNpb246IGEgdXNlciBhZGRzIGFuIG91bmNlIGFtb3VudCwgc2VlcyB0b2RheSdzIHRvdGFsLCBhbmQgY2FuIGVkaXQgb3IgZGVsZXRlIHRvZGF5J3MgZW50cmllcy4gVGhlIGZpcnN0IHJlbGVhc2Ugd291bGQgbGVhdmUgb3V0IGRhaWx5IGdvYWxzLCByZW1pbmRlcnMsIG11bHRpLWRheSBoaXN0b3J5LCBhbmQgb3RoZXIgdW5pdHMup29wdGlvbnOV2WNEZWZhdWx0OiBhZGQgZW50cnksIHRvZGF5J3MgdG90YWwsIGVkaXQvZGVsZXRlIGVudHJpZXMuIE5vIGdvYWxzLCByZW1pbmRlcnMsIGhpc3Rvcnkgb3Igb3RoZXIgdW5pdHPZI0RlZmF1bHQgcGx1cyBtdWx0aS1kYXkgaGlzdG9yeSB2aWV32SREZWZhdWx0IHBsdXMgZGFpbHkgZ29hbCBhbmQgcHJvZ3Jlc3PZMUFkZCBlbnRyeSBhbmQgdG9kYXkncyB0b3RhbCBvbmx5IChubyBlZGl0L2RlbGV0ZSmlT3RoZXKjZm9yrXByb2R1Y3Qtb3duZXKiaWTZIDBjYTY3ODc0ZmEyZTVjOWE3MDAwMTIyZDM3YmZkZThlr3Jlc3BvbnNlX3NjaGVtYcA="
    },
    "taskPath": "~__pregel_pull, question"
+  },
+  {
+   "taskId": "76372377-c262-e107-5d37-faf578378615",
+   "index": -4,
+   "channel": "__resume__",
+   "value": {
+    "type": "msgpack",
+    "data": "kYOiaWSjcS0ypHRleHTZY0RlZmF1bHQ6IGFkZCBlbnRyeSwgdG9kYXkncyB0b3RhbCwgZWRpdC9kZWxldGUgZW50cmllcy4gTm8gZ29hbHMsIHJlbWluZGVycywgaGlzdG9yeSBvciBvdGhlciB1bml0c6phbnN3ZXJlZEJ5gqVsb2dpbrNtYXlha29zdEBhbWF6b24uY29tpG5hbWWzbWF5YWtvc3RAYW1hem9uLmNvbQ=="
+   },
+   "taskPath": "~__pregel_pull, question"
+  },
+  {
+   "taskId": "76372377-c262-e107-5d37-faf578378615",
+   "index": 1,
+   "channel": "nodes",
+   "value": {
+    "type": "msgpack",
+    "data": "gadjbGFyaWZ5iKVzdGF0ZadydW5uaW5npXBhcnRzg6hnZW5lcmF0ZadwZW5kaW5npWhvb2tzp3BlbmRpbmeodmFsaWRhdGWncGVuZGluZ6dyZXBhaXJzAKt2YWxpZGF0aW9ucwCocHJvYmxlbXOQp2Fuc3dlcnOSg6JpZKNxLTGkdGV4dNlHRXhpc3RpbmcgY29uc3VtZXIgaGVhbHRoL3dlbGxuZXNzIGFwcCwgaW5kaXZpZHVhbCBhZHVsdCB1c2VycyAoZGVmYXVsdCmrYW5zd2VyZWRfYnmCpWxvZ2lus21heWFrb3N0QGFtYXpvbi5jb22kbmFtZbNtYXlha29zdEBhbWF6b24uY29tg6JpZKNxLTKkdGV4dNljRGVmYXVsdDogYWRkIGVudHJ5LCB0b2RheSdzIHRvdGFsLCBlZGl0L2RlbGV0ZSBlbnRyaWVzLiBObyBnb2FscywgcmVtaW5kZXJzLCBoaXN0b3J5IG9yIG90aGVyIHVuaXRzq2Fuc3dlcmVkX2J5gqVsb2dpbrNtYXlha29zdEBhbWF6b24uY29tpG5hbWWzbWF5YWtvc3RAYW1hem9uLmNvbaVyb3V0ZcCwcGVuZGluZ19xdWVzdGlvbsA="
+   },
+   "taskPath": "~__pregel_pull, question"
+  },
+  {
+   "taskId": "76372377-c262-e107-5d37-faf578378615",
+   "index": 2,
+   "channel": "question_count",
+   "value": {
+    "type": "msgpack",
+    "data": "Ag=="
+   },
+   "taskPath": "~__pregel_pull, question"
+  },
+  {
+   "taskId": "76372377-c262-e107-5d37-faf578378615",
+   "index": 3,
+   "channel": "branch:to:generate",
+   "value": {
+    "type": "null",
+    "data": ""
+   },
+   "taskPath": "~__pregel_pull, question"
   }
  ]
 }
