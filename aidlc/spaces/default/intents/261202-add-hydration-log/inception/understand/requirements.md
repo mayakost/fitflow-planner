@@ -33,7 +33,7 @@ Greenfield: no system exists. No code repository is available to read, so the co
 | FR-3 | Must | The user can edit the amount of an existing entry, and today's total updates. | [answer:q-2] |
 | FR-4 | Must | The user can delete an existing entry, and today's total updates. | [answer:q-2] |
 | FR-5 | Must | The system shows and accepts amounts in ounces only. | [doc:inception/understand/idea.md] [answer:q-2] |
-| FR-6 | Must | The system rejects an amount that is not a number greater than 0 and shows an error message. | [assumption] |
+| FR-6 | Should | The system rejects an amount that is not a number greater than 0 and shows an error message. | [assumption] |
 | FR-7 | Must | The system saves each entry to the user's account, and each user sees only their own entries. | [answer:q-1] [assumption] AS-2 |
 | FR-8 | Should | The system assigns each entry to a calendar day in the user's local time. | [assumption] AS-1 |
 | FR-9 | Should | An entry that the user adds shows in today's total without a manual refresh. | [assumption] |

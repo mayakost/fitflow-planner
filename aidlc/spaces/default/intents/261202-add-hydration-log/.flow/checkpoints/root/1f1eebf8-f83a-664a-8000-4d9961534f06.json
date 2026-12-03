@@ -19,7 +19,7 @@
    "channel": "__interrupt__",
    "value": {
     "type": "msgpack",
-    "data": "kcevApOvbGFuZ2dyYXBoLnR5cGVzqUludGVycnVwdIOldmFsdWWHpGtpbmSoZ2VuZXJhdGWlc3RhZ2WqdW5kZXJzdGFuZKRub2RlrHJlcXVpcmVtZW50c6RnYXRlwKdhdHRlbXB0AKpxdWVzdGlvbklkwKhxdWVzdGlvbsCiaWTZIGRjZGQxYjA4MDJmZDIzNzk5NjFiNGVkMzk0MTE3NjM1r3Jlc3BvbnNlX3NjaGVtYcA="
+    "data": "kcevApOvbGFuZ2dyYXBoLnR5cGVzqUludGVycnVwdIOldmFsdWWHpGtpbmSodmFsaWRhdGWlc3RhZ2WqdW5kZXJzdGFuZKRub2RlrHJlcXVpcmVtZW50c6RnYXRlwKdhdHRlbXB0AapxdWVzdGlvbklkwKhxdWVzdGlvbsCiaWTZIDA4ZjM1YWZiMzcyOWIyYmM1MjI2MDhiMjhiYmZjMjBir3Jlc3BvbnNlX3NjaGVtYcA="
    },
    "taskPath": "~__pregel_pull, understand"
   },
@@ -29,7 +29,7 @@
    "channel": "__resume__",
    "value": {
     "type": "msgpack",
-    "data": "g6JpZKNxLTOkdGV4dNlcV2hlcmUgY2FuIEkgZmluZCB0aGlzIGFydGlmYWN0IHlvdSBtZW50aW9uIGluIHRoZSBwYXRoIGluY2VwdGlvbi91bmRlcnN0YW5kL3JlcXVpcmVtZW50cy5tZD+qYW5zd2VyZWRCeYKlbG9naW6zbWF5YWtvc3RAYW1hem9uLmNvbaRuYW1ls21heWFrb3N0QGFtYXpvbi5jb20="
+    "data": "gaZhY3Rpb26kZG9uZQ=="
    },
    "taskPath": ""
   }
