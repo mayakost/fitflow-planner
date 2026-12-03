@@ -5,11 +5,11 @@
   "flow": "aidlc-lite",
   "flowVersion": "0.1.0",
   "status": "running",
-  "updatedAt": "2026-12-03T02:26:11Z",
+  "updatedAt": "2026-12-03T02:26:26Z",
   "current": {
     "stage": "understand",
     "node": "user-stories",
-    "part": "generate"
+    "part": "validate"
   },
   "openQuestions": [],
   "stages": [
@@ -94,15 +94,15 @@
           "parts": [
             {
               "kind": "generate",
-              "state": "running"
+              "state": "done"
             },
             {
               "kind": "hooks",
-              "state": "pending"
+              "state": "done"
             },
             {
               "kind": "validate",
-              "state": "pending"
+              "state": "running"
             }
           ],
           "gate": null
