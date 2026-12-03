@@ -5,11 +5,11 @@
   "flow": "aidlc-lite",
   "flowVersion": "0.1.0",
   "status": "running",
-  "updatedAt": "2026-12-03T02:25:36Z",
+  "updatedAt": "2026-12-03T02:25:44Z",
   "current": {
     "stage": "understand",
     "node": "requirements",
-    "part": "generate"
+    "part": "validate"
   },
   "openQuestions": [],
   "stages": [
@@ -72,7 +72,7 @@
           "parts": [
             {
               "kind": "generate",
-              "state": "running"
+              "state": "done"
             },
             {
               "kind": "hooks",
@@ -80,7 +80,7 @@
             },
             {
               "kind": "validate",
-              "state": "failed"
+              "state": "running"
             }
           ],
           "gate": null

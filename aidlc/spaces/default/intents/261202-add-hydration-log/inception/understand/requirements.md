@@ -43,10 +43,10 @@ Greenfield: no system exists. No code repository is available to read, so the co
 | ID | Priority | Requirement | Source |
 |----|----------|-------------|--------|
 | NFR-1 | Should | Performance: adding, editing, or deleting an entry updates today's total within [TODO: set target] seconds at the 95th percentile. | [assumption] |
-| NFR-2 | Must | Security: a user cannot read, edit, or delete another user's entries; the system checks the account on every request. | [answer:q-1] [assumption] AS-2 |
+| NFR-2 | Must | Security: 0 entries of another user can be read, edited, or deleted; the system checks the account on 100% of requests. | [answer:q-1] [assumption] AS-2 |
 | NFR-3 | Should | Reliability: a saved entry persists, with 0 entries lost after a successful save. | [assumption] |
 | NFR-4 | Should | Usability: a user can add an entry in no more than [TODO: set target] taps or steps. | [assumption] |
-| NFR-5 | Could | Operability: the system records an error log line for each failed save, with the user id and no health data in the text. | [assumption] |
+| NFR-5 | Could | Operability: the system records 1 error log line for 100% of failed saves, with the user id and 0 health data values in the text; [TODO: set target] days of log retention. | [assumption] |
 
 ## Risk Assessment
 
