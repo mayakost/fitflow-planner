@@ -4,12 +4,12 @@
   "title": "add hydration log",
   "flow": "aidlc-lite",
   "flowVersion": "0.1.0",
-  "status": "running",
-  "updatedAt": "2026-12-03T02:26:26Z",
+  "status": "waiting_signoff",
+  "updatedAt": "2026-12-03T02:26:40Z",
   "current": {
     "stage": "understand",
-    "node": "user-stories",
-    "part": "validate"
+    "node": null,
+    "part": "gate"
   },
   "openQuestions": [],
   "stages": [
@@ -88,7 +88,7 @@
         {
           "id": "user-stories",
           "title": "User stories",
-          "state": "running",
+          "state": "done",
           "repairs": 0,
           "locked": false,
           "parts": [
@@ -102,7 +102,7 @@
             },
             {
               "kind": "validate",
-              "state": "running"
+              "state": "done"
             }
           ],
           "gate": null
@@ -113,7 +113,7 @@
         "title": "Requirements sign-off",
         "role": "product-owner",
         "locked": true,
-        "state": "pending",
+        "state": "waiting",
         "pullRequestUrl": null,
         "signer": null,
         "signedAt": null,
