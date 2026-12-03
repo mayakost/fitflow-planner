@@ -3,8 +3,8 @@
 - **Intent:** 261202-add-hydration-log
 - **Flow:** aidlc-lite@0.1.0
 - **Status:** running
-- **Current:** understand / intake / generate
-- **Updated:** 2026-12-03T02:16:33Z
+- **Current:** understand / intake / validate
+- **Updated:** 2026-12-03T02:17:12Z
 
 ## Stages
 
