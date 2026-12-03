@@ -1,0 +1,27 @@
+{
+ "schema": "shipyard.flow.checkpoint/v1",
+ "threadId": "261202-add-hydration-log",
+ "checkpointNs": "understand:3ff70b99-85c0-023f-3983-acb080f9680d",
+ "checkpointId": "1f1eebfb-c1ba-6c73-8001-e94fa7c3954d",
+ "parentCheckpointId": "1f1eebf8-f845-64b9-8000-b20873f308e0",
+ "checkpoint": {
+  "type": "msgpack",
+  "data": "h6F2BKJ0c9kgMjAyNi0xMi0wM1QwMjoxNzo0OC43MjkwMzQrMDA6MDCiaWTZJDFmMWVlYmZiLWMxYmEtNmM3My04MDAxLWU5NGZhN2MzOTU0ZK5jaGFubmVsX3ZhbHVlc4Slbm9kZXOBpmludGFrZYilc3RhdGWkZG9uZaVwYXJ0c4OoZ2VuZXJhdGWkZG9uZaVob29rc6Rkb25lqHZhbGlkYXRlpGRvbmWncmVwYWlycwGrdmFsaWRhdGlvbnMCqHByb2JsZW1zkKdhbnN3ZXJzkKVyb3V0ZcCwcGVuZGluZ19xdWVzdGlvbsClZ2F0ZXOArnF1ZXN0aW9uX2NvdW50ALFicmFuY2g6dG86Y2xhcmlmecCwY2hhbm5lbF92ZXJzaW9uc4apX19zdGFydF9f2SAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMqVub2Rlc9kgMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDOlZ2F0ZXPZIDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAzrnF1ZXN0aW9uX2NvdW502SAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM7BicmFuY2g6dG86aW50YWtl2SAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwM7FicmFuY2g6dG86Y2xhcmlmedkgMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDOtdmVyc2lvbnNfc2VlboSpX19pbnB1dF9fgKlfX3N0YXJ0X1+BqV9fc3RhcnRfX9kgMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDGtX19pbnRlcnJ1cHRfX4Wlbm9kZXPZIDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAypWdhdGVz2SAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMq5xdWVzdGlvbl9jb3VudNkgMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDKpX19zdGFydF9f2SAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMrBicmFuY2g6dG86aW50YWtl2SAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMqZpbnRha2WBsGJyYW5jaDp0bzppbnRha2XZIDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAysHVwZGF0ZWRfY2hhbm5lbHOUsWJyYW5jaDp0bzpjbGFyaWZ5pWdhdGVzpW5vZGVzrnF1ZXN0aW9uX2NvdW50"
+ },
+ "metadata": {
+  "type": "msgpack",
+  "data": "g6Zzb3VyY2WkbG9vcKRzdGVwAadwYXJlbnRzgaDZJDFmMWVlYmY4LWY4M2EtNjY0YS04MDAwLTRkOTk2MTUzNGYwNg=="
+ },
+ "writes": [
+  {
+   "taskId": "c03d4e81-0186-dd55-a288-a3e4d59402df",
+   "index": -3,
+   "channel": "__interrupt__",
+   "value": {
+    "type": "msgpack",
+    "data": "kceqApOvbGFuZ2dyYXBoLnR5cGVzqUludGVycnVwdIOldmFsdWWHpGtpbmSoZ2VuZXJhdGWlc3RhZ2WqdW5kZXJzdGFuZKRub2Rlp2NsYXJpZnmkZ2F0ZcCnYXR0ZW1wdACqcXVlc3Rpb25JZMCocXVlc3Rpb27Aomlk2SA5YzVkZjZhZWIwNWU4NzM0OTE4MDZjY2NlYTA4MWJiNq9yZXNwb25zZV9zY2hlbWHA"
+   },
+   "taskPath": "~__pregel_pull, clarify"
+  }
+ ]
+}

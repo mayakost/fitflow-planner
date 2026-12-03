@@ -22,6 +22,46 @@
     "data": "kcepApOvbGFuZ2dyYXBoLnR5cGVzqUludGVycnVwdIOldmFsdWWHpGtpbmSodmFsaWRhdGWlc3RhZ2WqdW5kZXJzdGFuZKRub2RlpmludGFrZaRnYXRlwKdhdHRlbXB0AqpxdWVzdGlvbklkwKhxdWVzdGlvbsCiaWTZIDE5MzAwNWEyNzQ3YTc2OWMxMTQ5YWQyYTk2ZmY0NzE1r3Jlc3BvbnNlX3NjaGVtYcA="
    },
    "taskPath": "~__pregel_pull, intake"
+  },
+  {
+   "taskId": "2566f725-2abc-8ad0-f306-cb2ab28b78e0",
+   "index": 0,
+   "channel": "nodes",
+   "value": {
+    "type": "msgpack",
+    "data": "gaZpbnRha2WIpXN0YXRlpGRvbmWlcGFydHODqGdlbmVyYXRlpGRvbmWlaG9va3OkZG9uZah2YWxpZGF0ZaRkb25lp3JlcGFpcnMBq3ZhbGlkYXRpb25zAqhwcm9ibGVtc5CnYW5zd2Vyc5Clcm91dGXAsHBlbmRpbmdfcXVlc3Rpb27A"
+   },
+   "taskPath": "~__pregel_pull, intake"
+  },
+  {
+   "taskId": "2566f725-2abc-8ad0-f306-cb2ab28b78e0",
+   "index": 1,
+   "channel": "gates",
+   "value": {
+    "type": "msgpack",
+    "data": "gA=="
+   },
+   "taskPath": "~__pregel_pull, intake"
+  },
+  {
+   "taskId": "2566f725-2abc-8ad0-f306-cb2ab28b78e0",
+   "index": 2,
+   "channel": "question_count",
+   "value": {
+    "type": "msgpack",
+    "data": "AA=="
+   },
+   "taskPath": "~__pregel_pull, intake"
+  },
+  {
+   "taskId": "2566f725-2abc-8ad0-f306-cb2ab28b78e0",
+   "index": 3,
+   "channel": "branch:to:clarify",
+   "value": {
+    "type": "null",
+    "data": ""
+   },
+   "taskPath": "~__pregel_pull, intake"
   }
  ]
 }

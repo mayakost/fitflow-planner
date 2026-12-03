@@ -1,0 +1,29 @@
+{
+  "schema": "shipyard.flow.verdict/v1",
+  "node": "intake",
+  "attempt": 2,
+  "result": "pass",
+  "route": null,
+  "filesRead": [
+    "aidlc/spaces/default/intents/261202-add-hydration-log/.flow/flow/skills/intake-validator/SKILL.md",
+    "aidlc/spaces/default/intents/261202-add-hydration-log/.flow/flow/rules/verdict.md",
+    "aidlc/spaces/default/intents/261202-add-hydration-log/inception/understand/intake.md",
+    "aidlc/spaces/default/intents/261202-add-hydration-log/.flow/flow/skills/intake/templates/intake.md",
+    "aidlc/spaces/default/intents/261202-add-hydration-log/.flow/flow/rules/document-structure.md"
+  ],
+  "checks": [
+    {"id": "D1", "result": "pass", "evidence": "First non-blank line after frontmatter is '# Intake: Add hydration log'; no placeholder."},
+    {"id": "D2", "result": "pass", "evidence": "Template: 1 Source, 2 Sections Of The Source, 3 Validation, 4 Attached Docs. Document: same 4 in the same order, identical text."},
+    {"id": "D3", "result": "pass", "evidence": "No '<!-- guidance' found."},
+    {"id": "D4", "result": "pass", "evidence": "No '[TODO: write section'; all 4 sections have content (Attached Docs: 'None.')."},
+    {"id": "D5", "result": "pass", "evidence": "0 placeholders found."},
+    {"id": "D6", "result": "pass", "evidence": "No '<...>' template text outside the frontmatter/code fences."},
+    {"id": "D7", "result": "pass", "evidence": "Line 12: '**Practices followed:** none in this space', before the first '## '."},
+    {"id": "I1", "result": "pass", "evidence": "Source: 'Idea, at inception/understand/idea.md.' plus one quoted sentence; no table, story or design."},
+    {"id": "I2", "result": "pass", "evidence": "8 items (1-12). Customer, problem and cost, evidence, success metric, scope all present."},
+    {"id": "I3", "result": "pass", "evidence": "6 open items, each followed by text starting 'The clarify node must find ...'."},
+    {"id": "I4", "result": "pass", "evidence": "2 solid items (Wish, Unit) each tagged [doc:inception/understand/idea.md]; no [brd:] tags."},
+    {"id": "I5", "result": "pass", "evidence": "Idea source; section has the line 'The idea has no headings.'."},
+    {"id": "I6", "result": "pass", "evidence": "No FR-/NFR- ids, user stories or technical design; the scope examples are only prompts for clarification."}
+  ]
+}

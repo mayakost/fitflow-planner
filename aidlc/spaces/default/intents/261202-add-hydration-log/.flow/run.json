@@ -5,6 +5,7 @@
   "flowSource": "bundled",
   "gates": {},
   "loggedOnce": [
-    "node_started:intake"
+    "node_started:intake",
+    "node_started:clarify"
   ]
 }
