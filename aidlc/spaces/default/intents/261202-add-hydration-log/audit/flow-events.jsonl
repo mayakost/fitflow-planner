@@ -15,3 +15,6 @@
 {"at": "2026-12-03T02:20:53Z", "event": "part_finished", "stage": "understand", "node": "clarify", "part": "hooks", "state": "done"}
 {"at": "2026-12-03T02:21:10Z", "event": "node_started", "stage": "understand", "node": "requirements"}
 {"at": "2026-12-03T02:21:10Z", "event": "part_finished", "stage": "understand", "node": "clarify", "part": "validate", "state": "done"}
+{"at": "2026-12-03T02:21:29Z", "event": "part_finished", "stage": "understand", "node": "requirements", "part": "generate", "state": "done"}
+{"at": "2026-12-03T02:21:29Z", "event": "part_finished", "stage": "understand", "node": "requirements", "part": "hooks", "state": "failed"}
+{"at": "2026-12-03T02:21:29Z", "event": "question_asked", "stage": "understand", "node": "requirements", "id": "q-3"}

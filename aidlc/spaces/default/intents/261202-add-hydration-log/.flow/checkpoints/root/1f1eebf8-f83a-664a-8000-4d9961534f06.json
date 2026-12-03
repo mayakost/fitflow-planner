@@ -19,7 +19,7 @@
    "channel": "__interrupt__",
    "value": {
     "type": "msgpack",
-    "data": "kcevApOvbGFuZ2dyYXBoLnR5cGVzqUludGVycnVwdIOldmFsdWWHpGtpbmSoZ2VuZXJhdGWlc3RhZ2WqdW5kZXJzdGFuZKRub2RlrHJlcXVpcmVtZW50c6RnYXRlwKdhdHRlbXB0AKpxdWVzdGlvbklkwKhxdWVzdGlvbsCiaWTZIGE3NmJiMWU2MGM3ZGZiZmQ0NWVkNjM3NmExMmQzNmU1r3Jlc3BvbnNlX3NjaGVtYcA="
+    "data": "kcgBsgKTr2xhbmdncmFwaC50eXBlc6lJbnRlcnJ1cHSDpXZhbHVlh6RraW5kqHF1ZXN0aW9upXN0YWdlqnVuZGVyc3RhbmSkbm9kZaxyZXF1aXJlbWVudHOkZ2F0ZcCnYXR0ZW1wdACqcXVlc3Rpb25JZKNxLTOocXVlc3Rpb26DpHRleHTZ3lRoZSBzdGVwICdSZXF1aXJlbWVudHMnIG5lZWRzIGluZm9ybWF0aW9uIHRoYXQgb25seSBhIHBlcnNvbiBoYXM6CgotIGluY2VwdGlvbi91bmRlcnN0YW5kL3JlcXVpcmVtZW50cy5tZDogRlItNiBhcmUgTXVzdCByZXF1aXJlbWVudHMgdGhhdCByZXN0IG9ubHkgb24gYW4gYXNzdW1wdGlvbjsgYXNrIHRoZSB0ZWFtIHRvIGNvbmZpcm0gZWFjaCBvbmUsIG9yIGxvd2VyIGl0cyBwcmlvcml0eadvcHRpb25zkKNmb3KtcHJvZHVjdC1vd25lcqJpZNkgYTAzOWM3YjM2NmI0NDgyOTE0ODc0MWViMzAwMWFmYzWvcmVzcG9uc2Vfc2NoZW1hwA=="
    },
    "taskPath": "~__pregel_pull, understand"
   },
