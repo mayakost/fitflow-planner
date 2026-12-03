@@ -1,0 +1,29 @@
+schema: shipyard.flow.stage/v1
+id: build
+start: file-tickets
+nodes:
+  # The ticket node. Its generation skill runs package commands that B-4 adds to aidlc-factory-flow:
+  #   aidlc-factory-flow tickets file          files one epic for each workstream and one ticket for each task, once
+  #   aidlc-factory-flow tickets label <key>…  gives Codebot's trigger label to the tickets that the engineer confirms
+  #   aidlc-factory-flow status                refreshes construction/build/build-log.md with each pull request
+  # The package writes build-log.md from issue keys and URLs only (NFR-5). The node never calls collab-backend (ADR-8).
+  - id: file-tickets
+    title: File tickets
+    generate: {skill: file-tickets}
+    validate: {skill: file-tickets-validator}
+    inputs:
+      - inception/design/tasks/README.md
+      - inception/design/tasks/*-*.md
+    outputs:
+      - construction/build/build-log.md
+    template: skills/file-tickets/templates/build-log.md
+    rules:
+      - rules/verdict.md
+    hooks:
+      - builtin: required-sections
+        with:
+          file: construction/build/build-log.md
+          sections: [Tickets]
+    asks: engineering-lead
+    locked: true
+    next: end

@@ -1,0 +1,9 @@
+{
+  "schema": "shipyard.flow.record/v1",
+  "producer": "flow-factory/0.1.0",
+  "flow": "aidlc-lite",
+  "flowVersion": "0.1.0",
+  "space": "default",
+  "intentId": "261202-add-hydration-log",
+  "createdAt": "2026-12-03T02:16:33Z"
+}

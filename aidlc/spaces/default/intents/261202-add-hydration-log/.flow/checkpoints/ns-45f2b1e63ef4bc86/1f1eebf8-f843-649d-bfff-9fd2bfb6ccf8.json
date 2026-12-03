@@ -1,0 +1,57 @@
+{
+ "schema": "shipyard.flow.checkpoint/v1",
+ "threadId": "261202-add-hydration-log",
+ "checkpointNs": "understand:3ff70b99-85c0-023f-3983-acb080f9680d",
+ "checkpointId": "1f1eebf8-f843-649d-bfff-9fd2bfb6ccf8",
+ "parentCheckpointId": null,
+ "checkpoint": {
+  "type": "msgpack",
+  "data": "h6F2BKJ0c9kgMjAyNi0xMi0wM1QwMjoxNjozMy45MTY2MjgrMDA6MDCiaWTZJDFmMWVlYmY4LWY4NDMtNjQ5ZC1iZmZmLTlmZDJiZmI2Y2NmOK5jaGFubmVsX3ZhbHVlc4GpX19zdGFydF9fg6Vub2Rlc4ClZ2F0ZXOArnF1ZXN0aW9uX2NvdW50ALBjaGFubmVsX3ZlcnNpb25zgalfX3N0YXJ0X1/ZIDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAxrXZlcnNpb25zX3NlZW6BqV9faW5wdXRfX4CwdXBkYXRlZF9jaGFubmVsc5GpX19zdGFydF9f"
+ },
+ "metadata": {
+  "type": "msgpack",
+  "data": "g6Zzb3VyY2WlaW5wdXSkc3RlcP+ncGFyZW50c4Gg2SQxZjFlZWJmOC1mODNhLTY2NGEtODAwMC00ZDk5NjE1MzRmMDY="
+ },
+ "writes": [
+  {
+   "taskId": "ea1c626a-0ab8-859a-0b4c-dee6f0dae451",
+   "index": 0,
+   "channel": "nodes",
+   "value": {
+    "type": "msgpack",
+    "data": "gA=="
+   },
+   "taskPath": "~__pregel_pull, __start__"
+  },
+  {
+   "taskId": "ea1c626a-0ab8-859a-0b4c-dee6f0dae451",
+   "index": 1,
+   "channel": "gates",
+   "value": {
+    "type": "msgpack",
+    "data": "gA=="
+   },
+   "taskPath": "~__pregel_pull, __start__"
+  },
+  {
+   "taskId": "ea1c626a-0ab8-859a-0b4c-dee6f0dae451",
+   "index": 2,
+   "channel": "question_count",
+   "value": {
+    "type": "msgpack",
+    "data": "AA=="
+   },
+   "taskPath": "~__pregel_pull, __start__"
+  },
+  {
+   "taskId": "ea1c626a-0ab8-859a-0b4c-dee6f0dae451",
+   "index": 3,
+   "channel": "branch:to:intake",
+   "value": {
+    "type": "null",
+    "data": ""
+   },
+   "taskPath": "~__pregel_pull, __start__"
+  }
+ ]
+}

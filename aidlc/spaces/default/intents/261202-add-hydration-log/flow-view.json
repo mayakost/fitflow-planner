@@ -1,0 +1,262 @@
+{
+  "schema": "shipyard.flow.view/v1",
+  "intentId": "261202-add-hydration-log",
+  "title": "add hydration log",
+  "flow": "aidlc-lite",
+  "flowVersion": "0.1.0",
+  "status": "running",
+  "updatedAt": "2026-12-03T02:16:33Z",
+  "current": {
+    "stage": "understand",
+    "node": "intake",
+    "part": "generate"
+  },
+  "openQuestions": [],
+  "stages": [
+    {
+      "id": "understand",
+      "title": "Understand",
+      "state": "running",
+      "locked": true,
+      "nodes": [
+        {
+          "id": "intake",
+          "title": "Intake",
+          "state": "running",
+          "repairs": 0,
+          "locked": false,
+          "parts": [
+            {
+              "kind": "generate",
+              "state": "running"
+            },
+            {
+              "kind": "hooks",
+              "state": "pending"
+            },
+            {
+              "kind": "validate",
+              "state": "pending"
+            }
+          ],
+          "gate": null
+        },
+        {
+          "id": "clarify",
+          "title": "Clarify",
+          "state": "pending",
+          "repairs": 0,
+          "locked": false,
+          "parts": [
+            {
+              "kind": "generate",
+              "state": "pending"
+            },
+            {
+              "kind": "hooks",
+              "state": "pending"
+            },
+            {
+              "kind": "validate",
+              "state": "pending"
+            }
+          ],
+          "gate": null
+        },
+        {
+          "id": "requirements",
+          "title": "Requirements",
+          "state": "pending",
+          "repairs": 0,
+          "locked": true,
+          "parts": [
+            {
+              "kind": "generate",
+              "state": "pending"
+            },
+            {
+              "kind": "hooks",
+              "state": "pending"
+            },
+            {
+              "kind": "validate",
+              "state": "pending"
+            }
+          ],
+          "gate": null
+        },
+        {
+          "id": "user-stories",
+          "title": "User stories",
+          "state": "pending",
+          "repairs": 0,
+          "locked": false,
+          "parts": [
+            {
+              "kind": "generate",
+              "state": "pending"
+            },
+            {
+              "kind": "hooks",
+              "state": "pending"
+            },
+            {
+              "kind": "validate",
+              "state": "pending"
+            }
+          ],
+          "gate": null
+        }
+      ],
+      "gate": {
+        "id": "requirements-signoff",
+        "title": "Requirements sign-off",
+        "role": "product-owner",
+        "locked": true,
+        "state": "pending",
+        "pullRequestUrl": null,
+        "signer": null,
+        "signedAt": null,
+        "sha": null,
+        "reason": null
+      }
+    },
+    {
+      "id": "design",
+      "title": "Design",
+      "state": "pending",
+      "locked": true,
+      "nodes": [
+        {
+          "id": "technical-design",
+          "title": "Technical design",
+          "state": "pending",
+          "repairs": 0,
+          "locked": true,
+          "parts": [
+            {
+              "kind": "generate",
+              "state": "pending"
+            },
+            {
+              "kind": "hooks",
+              "state": "pending"
+            },
+            {
+              "kind": "validate",
+              "state": "pending"
+            }
+          ],
+          "gate": {
+            "id": "design-signoff",
+            "title": "Design sign-off",
+            "role": "architect",
+            "locked": true,
+            "state": "pending",
+            "pullRequestUrl": null,
+            "signer": null,
+            "signedAt": null,
+            "sha": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "task-breakdown",
+          "title": "Task breakdown",
+          "state": "pending",
+          "repairs": 0,
+          "locked": true,
+          "parts": [
+            {
+              "kind": "generate",
+              "state": "pending"
+            },
+            {
+              "kind": "hooks",
+              "state": "pending"
+            },
+            {
+              "kind": "validate",
+              "state": "pending"
+            }
+          ],
+          "gate": {
+            "id": "tasks-signoff",
+            "title": "Tasks sign-off",
+            "role": "engineering-lead",
+            "locked": true,
+            "state": "pending",
+            "pullRequestUrl": null,
+            "signer": null,
+            "signedAt": null,
+            "sha": null,
+            "reason": null
+          }
+        }
+      ],
+      "gate": null
+    },
+    {
+      "id": "build",
+      "title": "Build",
+      "state": "pending",
+      "locked": false,
+      "nodes": [
+        {
+          "id": "file-tickets",
+          "title": "File tickets",
+          "state": "pending",
+          "repairs": 0,
+          "locked": true,
+          "parts": [
+            {
+              "kind": "generate",
+              "state": "pending"
+            },
+            {
+              "kind": "hooks",
+              "state": "pending"
+            },
+            {
+              "kind": "validate",
+              "state": "pending"
+            }
+          ],
+          "gate": null
+        }
+      ],
+      "gate": null
+    },
+    {
+      "id": "ship",
+      "title": "Ship",
+      "state": "pending",
+      "locked": false,
+      "nodes": [
+        {
+          "id": "ship",
+          "title": "Ship",
+          "state": "pending",
+          "repairs": 0,
+          "locked": false,
+          "parts": [
+            {
+              "kind": "generate",
+              "state": "pending"
+            },
+            {
+              "kind": "hooks",
+              "state": "pending"
+            },
+            {
+              "kind": "validate",
+              "state": "pending"
+            }
+          ],
+          "gate": null
+        }
+      ],
+      "gate": null
+    }
+  ]
+}

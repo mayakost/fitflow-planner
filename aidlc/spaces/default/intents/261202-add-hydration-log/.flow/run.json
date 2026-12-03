@@ -1,0 +1,10 @@
+{
+  "schema": "shipyard.flow.run/v1",
+  "title": "add hydration log",
+  "flowDigest": "sha256:75abfc9786be32e9f1f12e5ed0cd28385ce8131d755ce17f0e0890177cedde63",
+  "flowSource": "bundled",
+  "gates": {},
+  "loggedOnce": [
+    "node_started:intake"
+  ]
+}

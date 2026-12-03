@@ -1,0 +1,134 @@
+schema: shipyard.flow.stage/v1
+id: design
+start: technical-design
+# Every node also gets the space's memory/ and knowledge/ files (docs/flow-format.md, section 5, "Inputs").
+nodes:
+  - id: technical-design
+    title: Technical design
+    generate: {skill: technical-design}
+    validate: {skill: technical-design-validator}
+    inputs:
+      - inception/understand/requirements.md
+      - inception/understand/user-stories.md
+      - inception/understand/clarifications.md
+      - inception/understand/intake.md
+      - questions/answered/*.md
+    outputs:
+      - inception/design/design.md
+    template: skills/technical-design/templates/design.md
+    rules:
+      - rules/document-structure.md
+      - rules/source-tags.md
+      - rules/verdict.md
+    hooks:
+      - builtin: required-sections
+        with:
+          file: inception/design/design.md
+          sections:
+            - 1. Context
+            - 2. Technical Prerequisites
+            - 3. Constraints
+            - 4. Risks And Mitigations
+            - 5. Proposed Solution
+            - 6. Architecture
+            - 7. Sequence Diagrams
+            - 8. Data Model
+            - 9. API Changes
+            - 10. Key Decisions
+            - 11. Testing Plan
+            - 12. Operational Requirements
+            - 13. Delivery Plan
+            - 14. Requirement Coverage
+      # The design's own requirement rows: technical prerequisites and operational requirements.
+      - builtin: requirement-sources
+        with:
+          file: inception/design/design.md
+          prefixes: [TP, OPS]
+          assumptions_heading: Assumptions
+      - builtin: traceability
+        id: design-covers-requirements
+        with:
+          file: inception/understand/requirements.md
+          id_prefix: FR
+          covered_by: {file: inception/design/design.md, section: 14. Requirement Coverage}
+          only_priorities: [Must, Should]
+      - builtin: practices-followed
+    asks: architect
+    locked: true
+    gate:
+      id: design-signoff
+      title: Design sign-off
+      role: architect
+      locked: true
+      paths:
+        - inception/design/design.md
+    next: task-breakdown
+
+  - id: task-breakdown
+    title: Task breakdown
+    generate: {skill: task-breakdown}
+    validate: {skill: task-breakdown-validator}
+    inputs:
+      - inception/understand/requirements.md
+      - inception/understand/user-stories.md
+      - inception/design/design.md
+      - questions/answered/*.md
+    # README.md is the index and holds the epics. Each task is tasks/<key>.md, such as tasks/A-1.md; the "*-*.md" glob
+    # matches the task files and not README.md.
+    outputs:
+      - inception/design/tasks/README.md
+      - inception/design/tasks/*-*.md
+    template: skills/task-breakdown/templates/tasks-readme.md
+    rules:
+      - rules/document-structure.md
+      - rules/task-file.md
+      - rules/verdict.md
+      - skills/task-breakdown/templates/task.md
+    hooks:
+      - builtin: required-sections
+        with:
+          file: inception/design/tasks/README.md
+          sections: [Epics, Status, Dependency Graph, Ready To Start, Parallel Workstreams, Requirement Coverage, Needs A Human]
+      # The full trace (FR-4): each Must and Should requirement, and each story, is named by a task file.
+      - builtin: traceability
+        id: requirements-have-tasks
+        with:
+          file: inception/understand/requirements.md
+          section: Functional Requirements
+          id_prefix: FR
+          covered_by: {file: inception/design/tasks/*-*.md}
+          only_priorities: [Must, Should]
+      - builtin: traceability
+        id: stories-have-tasks
+        with:
+          file: inception/understand/user-stories.md
+          section: Story Index
+          id_prefix: US
+          covered_by: {file: inception/design/tasks/*-*.md}
+      # No task may create or change a path that Codebot never changes (#31).
+      - builtin: protected-paths
+        with:
+          files: [inception/design/tasks/*-*.md]
+      # A task that modifies or reads a file another task creates is blocked by that task (#49).
+      - builtin: creators-block-users
+        with:
+          files: [inception/design/tasks/*-*.md]
+      # A task copies what Codebot needs instead of pointing to the design, which Codebot never reads (#52).
+      - builtin: self-contained-tasks
+        with:
+          files: [inception/design/tasks/*-*.md]
+      - builtin: practices-followed
+        with:
+          files: [inception/design/tasks/README.md]
+    asks: engineering-lead
+    locked: true
+    lock_hooks: true
+    lock_validator: true
+    gate:
+      id: tasks-signoff
+      title: Tasks sign-off
+      role: engineering-lead
+      locked: true
+      paths:
+        - inception/design/tasks
+    next: end

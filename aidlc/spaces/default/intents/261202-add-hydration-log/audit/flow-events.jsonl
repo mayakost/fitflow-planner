@@ -1,0 +1,2 @@
+{"at": "2026-12-03T02:16:33Z", "event": "run_started", "flow": "aidlc-lite", "flowVersion": "0.1.0"}
+{"at": "2026-12-03T02:16:33Z", "event": "node_started", "stage": "understand", "node": "intake"}

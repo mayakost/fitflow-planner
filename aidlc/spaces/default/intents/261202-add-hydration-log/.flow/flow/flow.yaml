@@ -1,0 +1,38 @@
+schema: shipyard.flow/v1
+id: aidlc-lite
+version: 0.1.0
+title: AIDLC lite
+description: >-
+  Four stages, each a whole AIDLC phase in one pass: Understand, Design, Build, and Ship.
+  Each node generates, runs its hooks, and is judged by a validator in a new agent context.
+stages:
+  - id: understand
+    title: Understand
+    folder: inception/understand
+    graph: stages/understand.yaml
+    locked: true
+    gate:
+      id: requirements-signoff
+      title: Requirements sign-off
+      role: product-owner
+      locked: true
+      paths:
+        - inception/understand
+  # The design needs two sign-offs, so the stage has no gate of its own: each of its two nodes has a node gate with
+  # its own paths (the architect signs design.md, the engineering lead signs the tasks).
+  - id: design
+    title: Design
+    folder: inception/design
+    graph: stages/design.yaml
+    locked: true
+  # Build files the signed tasks as tickets that Codebot accepts, and the engineer confirms which ones Codebot builds.
+  # Each pull request is signed in the code repository by its own CODEOWNERS, so the stage has no gate.
+  - id: build
+    title: Build
+    folder: construction/build
+    graph: stages/build.yaml
+  # A placeholder: the team's CI/CD releases (FR-16).
+  - id: ship
+    title: Ship
+    folder: operation/ship
+    graph: stages/ship.yaml

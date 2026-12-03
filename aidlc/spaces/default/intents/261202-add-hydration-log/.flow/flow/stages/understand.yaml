@@ -1,0 +1,127 @@
+schema: shipyard.flow.stage/v1
+id: understand
+start: intake
+# Every node also gets the space's memory/ and knowledge/ files. The engine adds them to each instruction as
+# "practices" and "knowledge" (docs/flow-format.md, section 5, "Inputs"), so no node lists them here.
+nodes:
+  - id: intake
+    title: Intake
+    generate: {skill: intake}
+    validate: {skill: intake-validator}
+    inputs:
+      - inception/understand/brd.md
+      - inception/understand/idea.md
+      - inception/understand/docs/*
+    outputs:
+      - inception/understand/intake.md
+    template: skills/intake/templates/intake.md
+    rules:
+      - rules/document-structure.md
+      - rules/verdict.md
+    hooks:
+      - builtin: required-sections
+        with:
+          file: inception/understand/intake.md
+          sections: [Source, Sections Of The Source, Validation, Attached Docs]
+      - builtin: practices-followed
+    asks: product-owner
+    next: clarify
+
+  - id: clarify
+    title: Clarify
+    generate: {skill: clarify}
+    validate: {skill: clarify-validator}
+    inputs:
+      - inception/understand/brd.md
+      - inception/understand/idea.md
+      - inception/understand/docs/*
+      - inception/understand/intake.md
+      - questions/answered/*.md
+    outputs:
+      - inception/understand/clarifications.md
+    template: skills/clarify/templates/clarifications.md
+    rules:
+      - rules/document-structure.md
+      - rules/verdict.md
+    hooks:
+      - builtin: required-sections
+        with:
+          file: inception/understand/clarifications.md
+          sections: [Questions And Answers, Contradictions, Defaults Confirmed, Assumptions, Open Items]
+      - builtin: practices-followed
+    asks: product-owner
+    next: requirements
+
+  - id: requirements
+    title: Requirements
+    generate: {skill: requirements}
+    validate: {skill: requirements-validator}
+    inputs:
+      - inception/understand/brd.md
+      - inception/understand/idea.md
+      - inception/understand/docs/*
+      - inception/understand/intake.md
+      - inception/understand/clarifications.md
+      - questions/answered/*.md
+    outputs:
+      - inception/understand/requirements.md
+    template: skills/requirements/templates/requirements.md
+    rules:
+      - rules/document-structure.md
+      - rules/source-tags.md
+      - rules/verdict.md
+    hooks:
+      - builtin: required-sections
+        with:
+          file: inception/understand/requirements.md
+          sections:
+            - Scope And Context
+            - Functional Requirements
+            - Non-Functional Requirements
+            - Risk Assessment
+            - Constraints And Assumptions
+      - builtin: requirement-sources
+        with:
+          file: inception/understand/requirements.md
+          prefixes: [FR, NFR]
+          assumptions_heading: Assumptions
+      - builtin: practices-followed
+    asks: product-owner
+    locked: true
+    lock_hooks: true
+    lock_validator: true
+    next: user-stories
+
+  - id: user-stories
+    title: User stories
+    generate: {skill: user-stories}
+    validate: {skill: user-stories-validator}
+    inputs:
+      - inception/understand/brd.md
+      - inception/understand/idea.md
+      - inception/understand/clarifications.md
+      - inception/understand/requirements.md
+      - questions/answered/*.md
+    outputs:
+      - inception/understand/user-stories.md
+    template: skills/user-stories/templates/user-stories.md
+    rules:
+      - rules/document-structure.md
+      - rules/verdict.md
+    hooks:
+      - builtin: required-sections
+        with:
+          file: inception/understand/user-stories.md
+          sections: [Story Index, Stories, Coverage Check]
+      # Stories against requirements only. The task-breakdown node runs the full trace to the tasks.
+      - builtin: traceability
+        id: requirements-have-stories
+        with:
+          file: inception/understand/requirements.md
+          section: Functional Requirements
+          id_prefix: FR
+          covered_by: {file: inception/understand/user-stories.md}
+          only_priorities: [Must, Should]
+      - builtin: practices-followed
+    asks: product-owner
+    next: end

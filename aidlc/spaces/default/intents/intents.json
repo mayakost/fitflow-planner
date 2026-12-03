@@ -1,0 +1,19 @@
+[
+  {
+    "uuid": "5269ad76-e81d-426f-b4e4-2ff4a42238e1",
+    "slug": "add-hydration-log",
+    "dirName": "261202-add-hydration-log",
+    "scope": "feature",
+    "repos": [],
+    "status": "active",
+    "mode": "intent",
+    "branch": "intent/261202-add-hydration-log",
+    "pr": null,
+    "title": "add hydration log",
+    "flow": "aidlc-lite",
+    "flowVersion": "0.1.0",
+    "prs": [],
+    "openedAt": "2026-12-03T02:16:33Z",
+    "closedAt": null
+  }
+]
