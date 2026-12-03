@@ -29,3 +29,4 @@
 {"at": "2026-12-03T02:26:26Z", "event": "part_finished", "stage": "understand", "node": "user-stories", "part": "generate", "state": "done"}
 {"at": "2026-12-03T02:26:26Z", "event": "part_finished", "stage": "understand", "node": "user-stories", "part": "hooks", "state": "done"}
 {"at": "2026-12-03T02:26:40Z", "event": "part_finished", "stage": "understand", "node": "user-stories", "part": "validate", "state": "done"}
+{"at": "2026-12-03T02:26:44Z", "event": "gate_opened", "stage": "understand", "gate": "requirements-signoff", "pullRequest": "https://github.com/mayakost/fitflow-planner/pull/6"}

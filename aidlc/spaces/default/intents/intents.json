@@ -12,7 +12,9 @@
     "title": "add hydration log",
     "flow": "aidlc-lite",
     "flowVersion": "0.1.0",
-    "prs": [],
+    "prs": [
+      "https://github.com/mayakost/fitflow-planner/pull/6"
+    ],
     "openedAt": "2026-12-03T02:16:33Z",
     "closedAt": null
   }

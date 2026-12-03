@@ -5,7 +5,7 @@
   "flow": "aidlc-lite",
   "flowVersion": "0.1.0",
   "status": "waiting_signoff",
-  "updatedAt": "2026-12-03T02:26:40Z",
+  "updatedAt": "2026-12-03T02:26:44Z",
   "current": {
     "stage": "understand",
     "node": null,
@@ -114,11 +114,11 @@
         "role": "product-owner",
         "locked": true,
         "state": "waiting",
-        "pullRequestUrl": null,
+        "pullRequestUrl": "https://github.com/mayakost/fitflow-planner/pull/6",
         "signer": null,
         "signedAt": null,
         "sha": null,
-        "reason": null
+        "reason": "waiting for a person in role product-owner to approve and merge #6"
       }
     },
     {
