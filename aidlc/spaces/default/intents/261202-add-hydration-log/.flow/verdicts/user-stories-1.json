@@ -1,0 +1,30 @@
+{
+  "schema": "shipyard.flow.verdict/v1",
+  "node": "user-stories",
+  "attempt": 1,
+  "result": "pass",
+  "route": null,
+  "filesRead": [
+    "aidlc/spaces/default/intents/261202-add-hydration-log/inception/understand/user-stories.md",
+    "aidlc/spaces/default/intents/261202-add-hydration-log/.flow/flow/skills/user-stories/templates/user-stories.md",
+    "aidlc/spaces/default/intents/261202-add-hydration-log/.flow/flow/rules/document-structure.md",
+    "aidlc/spaces/default/intents/261202-add-hydration-log/.flow/flow/rules/verdict.md",
+    "aidlc/spaces/default/intents/261202-add-hydration-log/.flow/flow/skills/user-stories-validator/SKILL.md"
+  ],
+  "checks": [
+    {"id": "D1", "result": "pass", "evidence": "First non-blank line after frontmatter is '# User Stories: Add hydration log'."},
+    {"id": "D2", "result": "pass", "evidence": "Template: 1 Story Index, 2 Stories, 3 Coverage Check. Document: 1 Story Index, 2 Stories, 3 Coverage Check. Same."},
+    {"id": "D3", "result": "pass", "evidence": "No '<!-- guidance' found."},
+    {"id": "D4", "result": "pass", "evidence": "No '[TODO: write section'; all 3 sections have content."},
+    {"id": "D5", "result": "pass", "evidence": "0 placeholders found."},
+    {"id": "D6", "result": "pass", "evidence": "No template '<...>' text left."},
+    {"id": "D7", "result": "pass", "evidence": "Line 9: '**Practices followed:** none in this space', before first ## heading."},
+    {"id": "U1", "result": "pass", "evidence": "5 stories (US-1..US-5); each has As a/I want to/So that, criteria (3-5 items), Traces to, and Priority Must."},
+    {"id": "U2", "result": "pass", "evidence": "Ids US-1 to US-5 in order, no gap or repeat."},
+    {"id": "U3", "result": "pass", "evidence": "Index has 5 rows; id, title, priority and requirements match each story's heading, Priority and Traces to lines."},
+    {"id": "U4", "result": "pass", "evidence": "Criteria state observable conditions (0 oz, error message, ounces only, refused access, 1 error log line). Criteria citing NFR-1/NFR-4 targets refer to numbers in the requirements."},
+    {"id": "U5", "result": "pass", "evidence": "No 'a lot', 'many', 'most', 'significant', 'several', 'huge' or 'often' found."},
+    {"id": "U6", "result": "pass", "evidence": "Coverage rows FR-1..FR-9 each appear in a story's Traces to line; every traced FR (1-9) is in the table; no UNCOVERED rows."},
+    {"id": "U7", "result": "pass", "evidence": "5 stories, within 1 to 25. Scope: add, view daily total, edit, delete, persistence and privacy of hydration entries."}
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "schema": "shipyard.flow.run/v1",
+  "title": "add hydration log",
+  "flowDigest": "sha256:75abfc9786be32e9f1f12e5ed0cd28385ce8131d755ce17f0e0890177cedde63",
+  "flowSource": "bundled",
+  "gates": {
+    "requirements-signoff": {
+      "id": "requirements-signoff",
+      "state": "waiting",
+      "pullRequestUrl": "https://github.com/mayakost/fitflow-planner/pull/6",
+      "pullRequestNumber": 6,
+      "signer": null,
+      "role": "product-owner",
+      "signedAt": null,
+      "sha": null,
+      "reason": "waiting for a person in role product-owner to approve and merge #6",
+      "signedFiles": {}
+    }
+  },
+  "loggedOnce": [
+    "node_started:intake",
+    "node_started:clarify",
+    "question_asked:q-1",
+    "question_answered:q-1",
+    "question_asked:q-2",
+    "question_answered:q-2",
+    "node_started:requirements",
+    "question_asked:q-3",
+    "question_answered:q-3",
+    "node_started:user-stories",
+    "gate_opened:requirements-signoff:6"
+  ]
+}

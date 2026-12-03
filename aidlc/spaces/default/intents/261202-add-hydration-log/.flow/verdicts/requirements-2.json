@@ -1,0 +1,34 @@
+{
+  "schema": "shipyard.flow.verdict/v1",
+  "node": "requirements",
+  "attempt": 2,
+  "result": "pass",
+  "route": null,
+  "filesRead": [
+    "aidlc/spaces/default/intents/261202-add-hydration-log/.flow/flow/skills/requirements-validator/SKILL.md",
+    "aidlc/spaces/default/intents/261202-add-hydration-log/.flow/flow/rules/verdict.md",
+    "aidlc/spaces/default/intents/261202-add-hydration-log/inception/understand/requirements.md",
+    "aidlc/spaces/default/intents/261202-add-hydration-log/.flow/flow/rules/document-structure.md",
+    "aidlc/spaces/default/intents/261202-add-hydration-log/.flow/flow/rules/source-tags.md",
+    "aidlc/spaces/default/intents/261202-add-hydration-log/.flow/flow/skills/requirements/templates/requirements.md"
+  ],
+  "checks": [
+    {"id": "D1", "result": "pass", "evidence": "First line after the frontmatter is '# Requirements: Add hydration log'; no placeholder."},
+    {"id": "D2", "result": "pass", "evidence": "Template and document both list 5 headings in the same order: 1 Scope And Context, 2 Functional Requirements, 3 Non-Functional Requirements, 4 Risk Assessment, 5 Constraints And Assumptions."},
+    {"id": "D3", "result": "pass", "evidence": "No '<!-- guidance' found."},
+    {"id": "D4", "result": "pass", "evidence": "No '[TODO: write section'; all 5 sections have content."},
+    {"id": "D5", "result": "pass", "evidence": "8 [TODO: ...] placeholders: Scope And Context 4 (Workspace, Problem and cost, Evidence of demand, Success metric), Existing System 1, Non-Functional Requirements 3 (NFR-1, NFR-4, NFR-5). This check does not fail."},
+    {"id": "D6", "result": "pass", "evidence": "No <...> template text found."},
+    {"id": "D7", "result": "pass", "evidence": "Line 12 '**Practices followed:** none in this space' sits before the first ## heading."},
+    {"id": "R1", "result": "pass", "evidence": "One North star sentence: individual adult users of an existing consumer health/wellness app log daily water ounces and see today's total."},
+    {"id": "R2", "result": "pass", "evidence": "Scope: feature. Workspace: greenfield; codeRepositories is empty, so no brownfield or [workspace:] fact is needed. Existing System says 'Greenfield: no system exists.'"},
+    {"id": "R3", "result": "pass", "evidence": "FR-1 to FR-9 and NFR-1 to NFR-5 are sequential with no gap or repeat; each row has one priority (Must, Should, or Could)."},
+    {"id": "R4", "result": "pass", "evidence": "Each of FR-1 to FR-9 states an input and an observable result, such as FR-6 'rejects an amount that is not a number greater than 0 and shows an error message'."},
+    {"id": "R5", "result": "pass", "evidence": "Each NFR gives a number or [TODO: set target]: NFR-1 TODO seconds p95, NFR-2 0 entries and 100%, NFR-3 0 entries lost, NFR-4 TODO taps, NFR-5 1 log line, 100%, TODO days."},
+    {"id": "R6", "result": "pass", "evidence": "No 'a lot', 'many', 'most', 'significant', 'several', 'huge', 'often', or 'some customers' found."},
+    {"id": "R7", "result": "pass", "evidence": "The assumption-tagged rows FR-2, FR-6, FR-7, FR-8, FR-9, NFR-1 to NFR-5 are all listed under ### Assumptions. No Must row is tagged only [assumption]: FR-2, FR-7, and NFR-2 also carry [answer:]."},
+    {"id": "R8", "result": "pass", "evidence": "No requirement row names a framework, database, cloud service, or architecture."},
+    {"id": "R9", "result": "pass", "evidence": "No 'US-' found."},
+    {"id": "R10", "result": "pass", "evidence": "5 risks (R-1 to R-5), each with a likelihood and impact of H, M, or L and a mitigation."}
+  ]
+}

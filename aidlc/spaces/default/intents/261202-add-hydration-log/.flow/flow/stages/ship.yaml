@@ -1,0 +1,24 @@
+schema: shipyard.flow.stage/v1
+id: ship
+start: ship
+nodes:
+  # A placeholder (FR-16). The team's CI/CD releases. The Ship task of the task breakdown writes the runbook, the
+  # monitoring, and the user documentation in the code repository.
+  - id: ship
+    title: Ship
+    generate: {skill: ship}
+    validate: {skill: ship-validator}
+    inputs:
+      - construction/build/build-log.md
+    outputs:
+      - operation/ship/ship.md
+    template: skills/ship/templates/ship.md
+    rules:
+      - rules/verdict.md
+    hooks:
+      - builtin: required-sections
+        with:
+          file: operation/ship/ship.md
+          sections: [Release, Pull Requests]
+      - builtin: practices-followed
+    next: end

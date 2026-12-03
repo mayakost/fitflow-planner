@@ -1,0 +1,14 @@
+# AIDLC lite sign-off roles. Replace <org> and the team names with your own.
+# Copy this file to .github/CODEOWNERS on the default branch of the record repository.
+# Each line maps the paths of one gate to the GitHub team of its role. In GitHub CODEOWNERS the last
+# matching line wins, so the tasks line comes after the design line: the engineering leads own the
+# task files, and the architects own design.md. A "*" matches one folder name: the space, then the intent.
+
+# requirements-signoff: the product owner signs inception/understand/.
+aidlc/spaces/*/intents/*/inception/understand/ @<org>/product-owners
+
+# design-signoff: the architect signs inception/design/design.md.
+aidlc/spaces/*/intents/*/inception/design/ @<org>/architects
+
+# tasks-signoff: the engineering lead signs inception/design/tasks/.
+aidlc/spaces/*/intents/*/inception/design/tasks/ @<org>/engineering-leads

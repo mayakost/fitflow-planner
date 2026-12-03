@@ -1,0 +1,262 @@
+{
+  "schema": "shipyard.flow.view/v1",
+  "intentId": "261202-add-hydration-log",
+  "title": "add hydration log",
+  "flow": "aidlc-lite",
+  "flowVersion": "0.1.0",
+  "status": "waiting_signoff",
+  "updatedAt": "2026-12-03T02:26:44Z",
+  "current": {
+    "stage": "understand",
+    "node": null,
+    "part": "gate"
+  },
+  "openQuestions": [],
+  "stages": [
+    {
+      "id": "understand",
+      "title": "Understand",
+      "state": "running",
+      "locked": true,
+      "nodes": [
+        {
+          "id": "intake",
+          "title": "Intake",
+          "state": "done",
+          "repairs": 1,
+          "locked": false,
+          "parts": [
+            {
+              "kind": "generate",
+              "state": "done"
+            },
+            {
+              "kind": "hooks",
+              "state": "done"
+            },
+            {
+              "kind": "validate",
+              "state": "done"
+            }
+          ],
+          "gate": null
+        },
+        {
+          "id": "clarify",
+          "title": "Clarify",
+          "state": "done",
+          "repairs": 0,
+          "locked": false,
+          "parts": [
+            {
+              "kind": "generate",
+              "state": "done"
+            },
+            {
+              "kind": "hooks",
+              "state": "done"
+            },
+            {
+              "kind": "validate",
+              "state": "done"
+            }
+          ],
+          "gate": null
+        },
+        {
+          "id": "requirements",
+          "title": "Requirements",
+          "state": "done",
+          "repairs": 1,
+          "locked": true,
+          "parts": [
+            {
+              "kind": "generate",
+              "state": "done"
+            },
+            {
+              "kind": "hooks",
+              "state": "done"
+            },
+            {
+              "kind": "validate",
+              "state": "done"
+            }
+          ],
+          "gate": null
+        },
+        {
+          "id": "user-stories",
+          "title": "User stories",
+          "state": "done",
+          "repairs": 0,
+          "locked": false,
+          "parts": [
+            {
+              "kind": "generate",
+              "state": "done"
+            },
+            {
+              "kind": "hooks",
+              "state": "done"
+            },
+            {
+              "kind": "validate",
+              "state": "done"
+            }
+          ],
+          "gate": null
+        }
+      ],
+      "gate": {
+        "id": "requirements-signoff",
+        "title": "Requirements sign-off",
+        "role": "product-owner",
+        "locked": true,
+        "state": "waiting",
+        "pullRequestUrl": "https://github.com/mayakost/fitflow-planner/pull/6",
+        "signer": null,
+        "signedAt": null,
+        "sha": null,
+        "reason": "waiting for a person in role product-owner to approve and merge #6"
+      }
+    },
+    {
+      "id": "design",
+      "title": "Design",
+      "state": "pending",
+      "locked": true,
+      "nodes": [
+        {
+          "id": "technical-design",
+          "title": "Technical design",
+          "state": "pending",
+          "repairs": 0,
+          "locked": true,
+          "parts": [
+            {
+              "kind": "generate",
+              "state": "pending"
+            },
+            {
+              "kind": "hooks",
+              "state": "pending"
+            },
+            {
+              "kind": "validate",
+              "state": "pending"
+            }
+          ],
+          "gate": {
+            "id": "design-signoff",
+            "title": "Design sign-off",
+            "role": "architect",
+            "locked": true,
+            "state": "pending",
+            "pullRequestUrl": null,
+            "signer": null,
+            "signedAt": null,
+            "sha": null,
+            "reason": null
+          }
+        },
+        {
+          "id": "task-breakdown",
+          "title": "Task breakdown",
+          "state": "pending",
+          "repairs": 0,
+          "locked": true,
+          "parts": [
+            {
+              "kind": "generate",
+              "state": "pending"
+            },
+            {
+              "kind": "hooks",
+              "state": "pending"
+            },
+            {
+              "kind": "validate",
+              "state": "pending"
+            }
+          ],
+          "gate": {
+            "id": "tasks-signoff",
+            "title": "Tasks sign-off",
+            "role": "engineering-lead",
+            "locked": true,
+            "state": "pending",
+            "pullRequestUrl": null,
+            "signer": null,
+            "signedAt": null,
+            "sha": null,
+            "reason": null
+          }
+        }
+      ],
+      "gate": null
+    },
+    {
+      "id": "build",
+      "title": "Build",
+      "state": "pending",
+      "locked": false,
+      "nodes": [
+        {
+          "id": "file-tickets",
+          "title": "File tickets",
+          "state": "pending",
+          "repairs": 0,
+          "locked": true,
+          "parts": [
+            {
+              "kind": "generate",
+              "state": "pending"
+            },
+            {
+              "kind": "hooks",
+              "state": "pending"
+            },
+            {
+              "kind": "validate",
+              "state": "pending"
+            }
+          ],
+          "gate": null
+        }
+      ],
+      "gate": null
+    },
+    {
+      "id": "ship",
+      "title": "Ship",
+      "state": "pending",
+      "locked": false,
+      "nodes": [
+        {
+          "id": "ship",
+          "title": "Ship",
+          "state": "pending",
+          "repairs": 0,
+          "locked": false,
+          "parts": [
+            {
+              "kind": "generate",
+              "state": "pending"
+            },
+            {
+              "kind": "hooks",
+              "state": "pending"
+            },
+            {
+              "kind": "validate",
+              "state": "pending"
+            }
+          ],
+          "gate": null
+        }
+      ],
+      "gate": null
+    }
+  ]
+}
