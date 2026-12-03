@@ -2,3 +2,5 @@
 {"at": "2026-12-03T02:16:33Z", "event": "node_started", "stage": "understand", "node": "intake"}
 {"at": "2026-12-03T02:17:12Z", "event": "part_finished", "stage": "understand", "node": "intake", "part": "generate", "state": "done"}
 {"at": "2026-12-03T02:17:12Z", "event": "part_finished", "stage": "understand", "node": "intake", "part": "hooks", "state": "done"}
+{"at": "2026-12-03T02:17:28Z", "event": "part_finished", "stage": "understand", "node": "intake", "part": "validate", "state": "failed"}
+{"at": "2026-12-03T02:17:28Z", "event": "repair", "stage": "understand", "node": "intake", "repairs": 1, "problems": 1}

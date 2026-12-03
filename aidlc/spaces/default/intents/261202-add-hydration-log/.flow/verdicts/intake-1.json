@@ -1,0 +1,29 @@
+{
+  "schema": "shipyard.flow.verdict/v1",
+  "node": "intake",
+  "attempt": 1,
+  "result": "fail",
+  "route": null,
+  "filesRead": [
+    "aidlc/spaces/default/intents/261202-add-hydration-log/.flow/flow/skills/intake-validator/SKILL.md",
+    "aidlc/spaces/default/intents/261202-add-hydration-log/.flow/flow/rules/verdict.md",
+    "aidlc/spaces/default/intents/261202-add-hydration-log/inception/understand/intake.md",
+    "aidlc/spaces/default/intents/261202-add-hydration-log/.flow/flow/skills/intake/templates/intake.md",
+    "aidlc/spaces/default/intents/261202-add-hydration-log/.flow/flow/rules/document-structure.md"
+  ],
+  "checks": [
+    {"id": "D1", "result": "pass", "evidence": "First non-blank line after frontmatter is '# Intake: Add hydration log'; no placeholder."},
+    {"id": "D2", "result": "pass", "evidence": "Template: 1 Source, 2 Sections Of The Source, 3 Validation, 4 Attached Docs. Document: same four, same order and text."},
+    {"id": "D3", "result": "pass", "evidence": "No '<!-- guidance' in the document."},
+    {"id": "D4", "result": "pass", "evidence": "No '[TODO: write section'. All four sections have content (Attached Docs: 'None.')."},
+    {"id": "D5", "result": "pass", "evidence": "0 placeholders found. Does not fail."},
+    {"id": "D6", "result": "pass", "evidence": "No '<...>' template text outside the frontmatter/code fences."},
+    {"id": "D7", "result": "pass", "evidence": "Line 12: '**Practices followed:** none in this space', before the first '## '."},
+    {"id": "I1", "result": "pass", "evidence": "Source: 'Idea, at `inception/understand/idea.md`.' plus the quoted wish; two sentences, no requirements or design."},
+    {"id": "I2", "result": "pass", "evidence": "8 items (1 to 12). Covers customer, problem and cost, evidence, success metric, scope (plus repository)."},
+    {"id": "I3", "result": "pass", "evidence": "All 6 '- [ ]' items say what the clarify node must find."},
+    {"id": "I4", "result": "fail", "evidence": "The two '- [x]' items use '[idea:wish]' and '[idea:limits]'. The skill allows only [brd:<section>], [doc:<path>], [knowledge:<path>]. 'idea:' is not an allowed tag. Use e.g. [doc:inception/understand/idea.md]."},
+    {"id": "I5", "result": "pass", "evidence": "The idea case: the section lists parts found and the line 'The idea has no headings.'"},
+    {"id": "I6", "result": "pass", "evidence": "No FR-/NFR- ids, user stories, or technical design found."}
+  ]
+}
