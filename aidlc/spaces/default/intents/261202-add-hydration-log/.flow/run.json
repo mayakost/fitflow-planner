@@ -6,6 +6,7 @@
   "gates": {},
   "loggedOnce": [
     "node_started:intake",
-    "node_started:clarify"
+    "node_started:clarify",
+    "question_asked:q-1"
   ]
 }

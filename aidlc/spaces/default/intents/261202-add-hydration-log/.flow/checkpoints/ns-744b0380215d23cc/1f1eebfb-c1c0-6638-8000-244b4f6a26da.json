@@ -22,6 +22,36 @@
     "data": "kceqApOvbGFuZ2dyYXBoLnR5cGVzqUludGVycnVwdIOldmFsdWWHpGtpbmSoZ2VuZXJhdGWlc3RhZ2WqdW5kZXJzdGFuZKRub2Rlp2NsYXJpZnmkZ2F0ZcCnYXR0ZW1wdACqcXVlc3Rpb25JZMCocXVlc3Rpb27Aomlk2SA5YzVkZjZhZWIwNWU4NzM0OTE4MDZjY2NlYTA4MWJiNq9yZXNwb25zZV9zY2hlbWHA"
    },
    "taskPath": "~__pregel_pull, generate"
+  },
+  {
+   "taskId": "b7fc94d1-5a5a-c50f-2b9d-db9c43ed4f08",
+   "index": -4,
+   "channel": "__resume__",
+   "value": {
+    "type": "msgpack",
+    "data": "kYOmYWN0aW9uo2Fza6R0ZXh02gEWV2hpY2ggcHJvZHVjdCBnZXRzIHRoZSBoeWRyYXRpb24gbG9nLCBhbmQgd2hvIGFyZSBpdHMgdXNlcnM/IFRoZSBpZGVhIHNheXMgb25seSAidXNlcnMiLiBEb2VzIGEgc3lzdGVtIGFscmVhZHkgZXhpc3QgZm9yIHRoaXMsIGFuZCBpZiBzbywgd2hpY2ggcmVwb3NpdG9yeSBob2xkcyBpdD8gRGVmYXVsdDogYW4gZXhpc3RpbmcgY29uc3VtZXIgaGVhbHRoIG9yIHdlbGxuZXNzIGFwcCB3aG9zZSB1c2VycyBhcmUgaW5kaXZpZHVhbCBhZHVsdHMgdHJhY2tpbmcgdGhlaXIgb3duIGhlYWx0aC6nb3B0aW9uc5TZR0V4aXN0aW5nIGNvbnN1bWVyIGhlYWx0aC93ZWxsbmVzcyBhcHAsIGluZGl2aWR1YWwgYWR1bHQgdXNlcnMgKGRlZmF1bHQp2SZOZXcgc3RhbmRhbG9uZSBhcHAsIG5vIGV4aXN0aW5nIHN5c3RlbdkxSW50ZXJuYWwgb3IgY29ycG9yYXRlIHdlbGxuZXNzIHRvb2wgZm9yIGVtcGxveWVlc6VPdGhlcg=="
+   },
+   "taskPath": "~__pregel_pull, generate"
+  },
+  {
+   "taskId": "b7fc94d1-5a5a-c50f-2b9d-db9c43ed4f08",
+   "index": 1,
+   "channel": "nodes",
+   "value": {
+    "type": "msgpack",
+    "data": "gadjbGFyaWZ5iKVzdGF0Za53YWl0aW5nX2Fuc3dlcqVwYXJ0c4OoZ2VuZXJhdGWncGVuZGluZ6Vob29rc6dwZW5kaW5nqHZhbGlkYXRlp3BlbmRpbmencmVwYWlycwCrdmFsaWRhdGlvbnMAqHByb2JsZW1zkKdhbnN3ZXJzkKVyb3V0ZcCwcGVuZGluZ19xdWVzdGlvboOkdGV4dNoBFldoaWNoIHByb2R1Y3QgZ2V0cyB0aGUgaHlkcmF0aW9uIGxvZywgYW5kIHdobyBhcmUgaXRzIHVzZXJzPyBUaGUgaWRlYSBzYXlzIG9ubHkgInVzZXJzIi4gRG9lcyBhIHN5c3RlbSBhbHJlYWR5IGV4aXN0IGZvciB0aGlzLCBhbmQgaWYgc28sIHdoaWNoIHJlcG9zaXRvcnkgaG9sZHMgaXQ/IERlZmF1bHQ6IGFuIGV4aXN0aW5nIGNvbnN1bWVyIGhlYWx0aCBvciB3ZWxsbmVzcyBhcHAgd2hvc2UgdXNlcnMgYXJlIGluZGl2aWR1YWwgYWR1bHRzIHRyYWNraW5nIHRoZWlyIG93biBoZWFsdGgup29wdGlvbnOU2UdFeGlzdGluZyBjb25zdW1lciBoZWFsdGgvd2VsbG5lc3MgYXBwLCBpbmRpdmlkdWFsIGFkdWx0IHVzZXJzIChkZWZhdWx0KdkmTmV3IHN0YW5kYWxvbmUgYXBwLCBubyBleGlzdGluZyBzeXN0ZW3ZMUludGVybmFsIG9yIGNvcnBvcmF0ZSB3ZWxsbmVzcyB0b29sIGZvciBlbXBsb3llZXOlT3RoZXKoZm9yX3JvbGWtcHJvZHVjdC1vd25lcg=="
+   },
+   "taskPath": "~__pregel_pull, generate"
+  },
+  {
+   "taskId": "b7fc94d1-5a5a-c50f-2b9d-db9c43ed4f08",
+   "index": 2,
+   "channel": "branch:to:question",
+   "value": {
+    "type": "null",
+    "data": ""
+   },
+   "taskPath": "~__pregel_pull, generate"
   }
  ]
 }
