@@ -22,6 +22,46 @@
     "data": "kcgBsgKTr2xhbmdncmFwaC50eXBlc6lJbnRlcnJ1cHSDpXZhbHVlh6RraW5kqHF1ZXN0aW9upXN0YWdlqnVuZGVyc3RhbmSkbm9kZaxyZXF1aXJlbWVudHOkZ2F0ZcCnYXR0ZW1wdACqcXVlc3Rpb25JZKNxLTOocXVlc3Rpb26DpHRleHTZ3lRoZSBzdGVwICdSZXF1aXJlbWVudHMnIG5lZWRzIGluZm9ybWF0aW9uIHRoYXQgb25seSBhIHBlcnNvbiBoYXM6CgotIGluY2VwdGlvbi91bmRlcnN0YW5kL3JlcXVpcmVtZW50cy5tZDogRlItNiBhcmUgTXVzdCByZXF1aXJlbWVudHMgdGhhdCByZXN0IG9ubHkgb24gYW4gYXNzdW1wdGlvbjsgYXNrIHRoZSB0ZWFtIHRvIGNvbmZpcm0gZWFjaCBvbmUsIG9yIGxvd2VyIGl0cyBwcmlvcml0eadvcHRpb25zkKNmb3KtcHJvZHVjdC1vd25lcqJpZNkgYTAzOWM3YjM2NmI0NDgyOTE0ODc0MWViMzAwMWFmYzWvcmVzcG9uc2Vfc2NoZW1hwA=="
    },
    "taskPath": "~__pregel_pull, question"
+  },
+  {
+   "taskId": "58f01a0a-3e24-daa0-a678-e88a9adae7f6",
+   "index": -4,
+   "channel": "__resume__",
+   "value": {
+    "type": "msgpack",
+    "data": "kYOiaWSjcS0zpHRleHTZXFdoZXJlIGNhbiBJIGZpbmQgdGhpcyBhcnRpZmFjdCB5b3UgbWVudGlvbiBpbiB0aGUgcGF0aCBpbmNlcHRpb24vdW5kZXJzdGFuZC9yZXF1aXJlbWVudHMubWQ/qmFuc3dlcmVkQnmCpWxvZ2lus21heWFrb3N0QGFtYXpvbi5jb22kbmFtZbNtYXlha29zdEBhbWF6b24uY29t"
+   },
+   "taskPath": "~__pregel_pull, question"
+  },
+  {
+   "taskId": "58f01a0a-3e24-daa0-a678-e88a9adae7f6",
+   "index": 1,
+   "channel": "nodes",
+   "value": {
+    "type": "msgpack",
+    "data": "gaxyZXF1aXJlbWVudHOIpXN0YXRlp3J1bm5pbmelcGFydHODqGdlbmVyYXRlp3BlbmRpbmelaG9va3OncGVuZGluZ6h2YWxpZGF0ZadwZW5kaW5np3JlcGFpcnMAq3ZhbGlkYXRpb25zAKhwcm9ibGVtc5GDpnNvdXJjZbhob29rOnJlcXVpcmVtZW50LXNvdXJjZXOkdGV4dNmZaW5jZXB0aW9uL3VuZGVyc3RhbmQvcmVxdWlyZW1lbnRzLm1kOiBGUi02IGFyZSBNdXN0IHJlcXVpcmVtZW50cyB0aGF0IHJlc3Qgb25seSBvbiBhbiBhc3N1bXB0aW9uOyBhc2sgdGhlIHRlYW0gdG8gY29uZmlybSBlYWNoIG9uZSwgb3IgbG93ZXIgaXRzIHByaW9yaXR5pWZpeGVypWh1bWFup2Fuc3dlcnORg6JpZKNxLTOkdGV4dNlcV2hlcmUgY2FuIEkgZmluZCB0aGlzIGFydGlmYWN0IHlvdSBtZW50aW9uIGluIHRoZSBwYXRoIGluY2VwdGlvbi91bmRlcnN0YW5kL3JlcXVpcmVtZW50cy5tZD+rYW5zd2VyZWRfYnmCpWxvZ2lus21heWFrb3N0QGFtYXpvbi5jb22kbmFtZbNtYXlha29zdEBhbWF6b24uY29tpXJvdXRlwLBwZW5kaW5nX3F1ZXN0aW9uwA=="
+   },
+   "taskPath": "~__pregel_pull, question"
+  },
+  {
+   "taskId": "58f01a0a-3e24-daa0-a678-e88a9adae7f6",
+   "index": 2,
+   "channel": "question_count",
+   "value": {
+    "type": "msgpack",
+    "data": "Aw=="
+   },
+   "taskPath": "~__pregel_pull, question"
+  },
+  {
+   "taskId": "58f01a0a-3e24-daa0-a678-e88a9adae7f6",
+   "index": 3,
+   "channel": "branch:to:generate",
+   "value": {
+    "type": "null",
+    "data": ""
+   },
+   "taskPath": "~__pregel_pull, question"
   }
  ]
 }

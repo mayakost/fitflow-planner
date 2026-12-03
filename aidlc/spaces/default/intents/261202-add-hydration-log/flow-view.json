@@ -4,21 +4,19 @@
   "title": "add hydration log",
   "flow": "aidlc-lite",
   "flowVersion": "0.1.0",
-  "status": "waiting_answer",
-  "updatedAt": "2026-12-03T02:21:29Z",
+  "status": "running",
+  "updatedAt": "2026-12-03T02:24:44Z",
   "current": {
     "stage": "understand",
     "node": "requirements",
-    "part": "question"
+    "part": "generate"
   },
-  "openQuestions": [
-    "q-3"
-  ],
+  "openQuestions": [],
   "stages": [
     {
       "id": "understand",
       "title": "Understand",
-      "state": "waiting_answer",
+      "state": "running",
       "locked": true,
       "nodes": [
         {
@@ -68,17 +66,17 @@
         {
           "id": "requirements",
           "title": "Requirements",
-          "state": "waiting_answer",
+          "state": "running",
           "repairs": 0,
           "locked": true,
           "parts": [
             {
               "kind": "generate",
-              "state": "done"
+              "state": "running"
             },
             {
               "kind": "hooks",
-              "state": "failed"
+              "state": "pending"
             },
             {
               "kind": "validate",
